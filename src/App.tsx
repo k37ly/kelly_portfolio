@@ -1,7 +1,7 @@
 import { lazy, Suspense, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react';
 import Home from './frames/home';
 import Projects from './frames/projects';
-import BayerContents from './BayerContents';
+import CaseContents from './CaseContents';
 import './portfolio.css';
 
 const pages = {
@@ -22,6 +22,8 @@ const navigation = [
   { href: '/projects', title: 'Рабочие проекты' },
   { href: '/contacts', title: 'Контакты' },
 ];
+
+const caseFrames = { '/case-blue': 'blue', '/case-alice': 'alice', '/case-bayer': 'bayer' } as const;
 
 function currentPath(): PagePath {
   const path = location.pathname.replace(/\/+$/, '') || '/';
@@ -92,6 +94,7 @@ export default function App() {
   const page = pages[path];
   const Frame = 'Frame' in page ? page.Frame : null;
   const isFlow = path.startsWith('/flow-');
+  const caseFrame = path in caseFrames ? caseFrames[path as keyof typeof caseFrames] : null;
 
   useLayoutEffect(() => {
     const previous = history.scrollRestoration;
@@ -165,7 +168,7 @@ export default function App() {
                 <Frame />
                 <RestoreScroll position={destinationScroll.current} />
               </ReferenceFrame>
-              {path === '/case-bayer' && <BayerContents />}
+              {caseFrame && <CaseContents key={caseFrame} caseFrame={caseFrame} />}
             </>
           ) : (
             <>
