@@ -1,4 +1,16 @@
+import type { ComponentPropsWithoutRef } from 'react';
 import { FrameImage, LoopingGif, DemoSlot } from '../FrameMedia';
+
+const demoPhoneClass = '-translate-x-1/2 absolute z-10 bottom-[21.18%] left-1/2 top-[22.45%] w-[172px] [transition:transform_1022ms_cubic-bezier(0.16,1,0.3,1)] group-hover/phone-demo:[transform:translateY(0.7px)_scale(1.813)] group-focus-visible/phone-demo:[transform:translateY(0.7px)_scale(1.813)] motion-reduce:transition-none';
+
+function DemoPhoneCard({ number, children, ...props }: ComponentPropsWithoutRef<'div'> & { number: number }) {
+  return (
+    <div {...props} className="group/phone-demo bg-[#020010] relative h-[665px] w-[620px] shrink-0 overflow-clip rounded-[30px] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#aa88ff]"
+      data-name="visual" role="figure" aria-label={`Демонстрация интерфейса «Дом с Алисой», ${number} из 6`} tabIndex={0}>
+      {children}
+    </div>
+  );
+}
 const imgProperty1Default = "/assets/bb6750b1067ed9fe.svg";
 const imgLogo = "/assets/c0e77bbf18c4e743.png";
 const imgChevronUp = "/assets/daf9de160e1334c9.svg";
@@ -1387,10 +1399,10 @@ export default function SmartHomeFull() {
                   <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
                 </div>
               </div>
-              <div className="group bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] shrink-0 w-[620px] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#aa88ff]" data-node-id="1:11187" data-name="visual" role="figure" aria-label="Демонстрация добавления устройства с Алисой" tabIndex={0}>
+              <DemoPhoneCard number={1} data-node-id="1:11187">
                 <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[628px] left-1/2 top-[calc(50%-0.39px)] w-[620px]" data-node-id="1:11188" data-name="Component 13">
                   <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11188;1:13239" />
-                  <div className="-translate-x-1/2 absolute z-10 bottom-[21.18%] left-1/2 top-[22.45%] w-[172px] [transition:transform_1022ms_cubic-bezier(0.16,1,0.3,1)] group-hover:[transform:translateY(0.7px)_scale(1.813)] group-focus-visible:[transform:translateY(0.7px)_scale(1.813)] motion-reduce:transition-none" data-node-id="I1:11188;1:13240" data-name="iPhone 16 Dark">
+                  <div className={demoPhoneClass} data-node-id="I1:11188;1:13240" data-name="iPhone 16 Dark">
                     <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11188;1:13241" data-name="side-buttons">
                       <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11188;1:13242">
                         <div className="flex-none rotate-180">
@@ -1683,17 +1695,17 @@ export default function SmartHomeFull() {
                     </div>
                   </div>
                 </div>
-              </div>
+              </DemoPhoneCard>
             </div>
             <div className="content-stretch flex gap-[36px] items-start relative shrink-0" data-node-id="1:11189">
               <div className="flex items-center justify-center relative shrink-0" data-node-id="1:11190">
                 <div className="-scale-y-100 flex-none rotate-180">
-                  <div className="bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] w-[620px]" data-name="visual">
+                  <DemoPhoneCard number={2}>
                     <div className="absolute flex h-[628px] items-center justify-center left-[-5px] top-[20px] w-[620px]" data-node-id="1:11191">
                       <div className="-scale-y-100 flex-none rotate-180">
                         <div className="h-[628px] relative w-[620px]" data-name="Component__2">
                           <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11191;1:14988" />
-                          <div className="-translate-x-1/2 absolute bottom-[21.18%] left-1/2 top-[22.45%] w-[172px]" data-node-id="I1:11191;1:14989" data-name="iPhone 16 Dark">
+                          <div className={demoPhoneClass} data-node-id="I1:11191;1:14989" data-name="iPhone 16 Dark">
                             <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11191;1:14990" data-name="side-buttons">
                               <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11191;1:14991">
                                 <div className="flex-none rotate-180">
@@ -1965,7 +1977,7 @@ export default function SmartHomeFull() {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </DemoPhoneCard>
                 </div>
               </div>
               <div className="content-stretch flex flex-col gap-[36px] items-start relative self-stretch shrink-0" data-node-id="1:11192">
@@ -2021,10 +2033,10 @@ export default function SmartHomeFull() {
                   <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
                 </div>
               </div>
-              <div className="bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] shrink-0 w-[620px]" data-node-id="1:11212" data-name="visual">
+              <DemoPhoneCard number={3} data-node-id="1:11212">
                 <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[628px] left-1/2 top-[calc(50%-0.39px)] w-[620px]" data-node-id="1:11213" data-name="Component 15">
                   <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11213;1:13985" />
-                  <div className="-translate-x-1/2 absolute bottom-[21.18%] left-1/2 top-[22.45%] w-[172px]" data-node-id="I1:11213;1:13986" data-name="iPhone 16 Dark">
+                  <div className={demoPhoneClass} data-node-id="I1:11213;1:13986" data-name="iPhone 16 Dark">
                     <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11213;1:13987" data-name="side-buttons">
                       <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11213;1:13988">
                         <div className="flex-none rotate-180">
@@ -2318,17 +2330,17 @@ export default function SmartHomeFull() {
                     </div>
                   </div>
                 </div>
-              </div>
+              </DemoPhoneCard>
             </div>
             <div className="content-stretch flex gap-[36px] items-start relative shrink-0" data-node-id="1:11214">
               <div className="flex items-center justify-center relative shrink-0" data-node-id="1:11215">
                 <div className="-scale-y-100 flex-none rotate-180">
-                  <div className="bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] w-[620px]" data-name="visual">
+                  <DemoPhoneCard number={4}>
                     <div className="absolute flex h-[628px] items-center justify-center left-[-5px] top-[20px] w-[620px]" data-node-id="1:11216">
                       <div className="-scale-y-100 flex-none rotate-180">
                         <div className="h-[628px] relative w-[620px]" data-name="Component__4">
                           <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11216;1:13612" />
-                          <div className="-translate-x-1/2 absolute bottom-[21.18%] left-1/2 top-[22.45%] w-[172px]" data-node-id="I1:11216;1:13613" data-name="iPhone 16 Dark">
+                          <div className={demoPhoneClass} data-node-id="I1:11216;1:13613" data-name="iPhone 16 Dark">
                             <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11216;1:13614" data-name="side-buttons">
                               <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11216;1:13615">
                                 <div className="flex-none rotate-180">
@@ -2623,7 +2635,7 @@ export default function SmartHomeFull() {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </DemoPhoneCard>
                 </div>
               </div>
               <div className="content-stretch flex flex-col gap-[36px] items-start relative self-stretch shrink-0" data-node-id="1:11217">
@@ -2682,12 +2694,12 @@ export default function SmartHomeFull() {
               </div>
               <div className="flex items-center justify-center relative shrink-0" data-node-id="1:11238">
                 <div className="-scale-y-100 flex-none rotate-180">
-                  <div className="bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] w-[620px]" data-name="visual">
+                  <DemoPhoneCard number={5}>
                     <div className="absolute flex h-[628px] items-center justify-center left-[-5px] top-[20px] w-[620px]" data-node-id="1:11239">
                       <div className="-scale-y-100 flex-none rotate-180">
                         <div className="h-[628px] relative w-[620px]" data-name="Component__5">
                           <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11239;1:15365" />
-                          <div className="-translate-x-1/2 absolute bottom-[21.18%] left-1/2 top-[22.45%] w-[172px]" data-node-id="I1:11239;1:15366" data-name="iPhone 16 Dark">
+                          <div className={demoPhoneClass} data-node-id="I1:11239;1:15366" data-name="iPhone 16 Dark">
                             <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11239;1:15367" data-name="side-buttons">
                               <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11239;1:15368">
                                 <div className="flex-none rotate-180">
@@ -2959,19 +2971,19 @@ export default function SmartHomeFull() {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </DemoPhoneCard>
                 </div>
               </div>
             </div>
             <div className="content-stretch flex gap-[36px] items-start relative shrink-0" data-node-id="1:11240">
               <div className="flex items-center justify-center relative shrink-0" data-node-id="1:11241">
                 <div className="-scale-y-100 flex-none rotate-180">
-                  <div className="bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] w-[620px]" data-name="visual">
+                  <DemoPhoneCard number={6}>
                     <div className="absolute flex h-[628px] items-center justify-center left-[-5px] top-[20px] w-[620px]" data-node-id="1:11242">
                       <div className="-scale-y-100 flex-none rotate-180">
                         <div className="h-[628px] relative w-[620px]" data-name="Component __6">
                           <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11242;1:14360" />
-                          <div className="-translate-x-1/2 absolute bottom-[21.18%] left-1/2 top-[22.45%] w-[172px]" data-node-id="I1:11242;1:14361" data-name="iPhone 16 Dark">
+                          <div className={demoPhoneClass} data-node-id="I1:11242;1:14361" data-name="iPhone 16 Dark">
                             <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11242;1:14362" data-name="side-buttons">
                               <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11242;1:14363">
                                 <div className="flex-none rotate-180">
@@ -3267,7 +3279,7 @@ export default function SmartHomeFull() {
                         </div>
                       </div>
                     </div>
-                  </div>
+                  </DemoPhoneCard>
                 </div>
               </div>
               <div className="content-stretch flex flex-col gap-[36px] items-start relative self-stretch shrink-0" data-node-id="1:11243">

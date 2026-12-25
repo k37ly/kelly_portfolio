@@ -22,9 +22,14 @@ export function LoopingGif({ altText, ...props }: ImageProps & { altText: string
   return <FrameImage key={src} {...props} src={src} alt={altText} />;
 }
 
-// Add the original files to public/media, then register their paths by slot.
-// Example: 'alice-11188': '/media/alice-scenario.mp4'
-const demoSources: Record<string, string> = {};
+const demoSources: Record<string, string> = {
+  'alice-11188': '/media/alice/4.mp4',
+  'alice-11191': '/media/alice/8.mp4',
+  'alice-11213': '/media/alice/11.mp4',
+  'alice-11216': '/media/alice/6.mp4',
+  'alice-11239': '/media/alice/2.mp4',
+  'alice-11242': '/media/alice/7.mp4',
+};
 
 export function DemoSlot({ slot, className, ...props }: ComponentPropsWithoutRef<'div'> & { slot: string }) {
   const [failed, setFailed] = useState(false);
@@ -35,7 +40,9 @@ export function DemoSlot({ slot, className, ...props }: ComponentPropsWithoutRef
       {src && !failed ? /\.gif(?:$|\?)/i.test(src) ? (
         motion && <FrameImage src={src} alt="Анимация интерфейса" className="size-full object-contain" />
       ) : (
-        <video aria-label="Демонстрация интерфейса" className="size-full object-contain" src={src} autoPlay={motion} controls={!motion} loop muted playsInline onError={() => setFailed(true)} />
+        <video aria-label="Демонстрация интерфейса" className="block size-full bg-black object-contain" src={src} preload="metadata" autoPlay={motion} controls={!motion} loop muted playsInline onError={() => setFailed(true)} />
+      ) : failed ? (
+        <span className="grid size-full place-items-center bg-black px-2 text-center font-display text-sm text-white" role="status">Видео недоступно</span>
       ) : (
         <span className="sr-only">Исходный файл демонстрации не приложен.</span>
       )}
