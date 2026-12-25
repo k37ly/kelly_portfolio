@@ -59,10 +59,8 @@ const imgVector3 = "/assets/d16acec1bceb3333.svg";
 const img15536C6A6Cb04D6F3412B05058A63F5F2 = "/assets/bace1e2a581549dd.svg";
 const imgGroup2136140265 = "/assets/76129b453a09dc42.svg";
 const imgVector12 = "/assets/873dcd73a86a3868.svg";
-const imgRectangle2085653842 = "/assets/1d50aefe87c2194e.svg";
-const imgGroup2136140244 = "/assets/eb00b903e741aa4b.svg";
-const imgVector = "/assets/d949af2c43e00832.svg";
-const imgGroup2136140245 = "/assets/6200a1655e2794aa.svg";
+const aboutNoteTab = "absolute inset-0 bg-[var(--note-paper)] [mask:url('/assets/eb00b903e741aa4b.svg')_center/100%_100%_no-repeat] transition-colors duration-300";
+const aboutNoteStar = "absolute inset-0 bg-[var(--note-star)] [mask:url('/assets/d949af2c43e00832.svg')_center/100%_100%_no-repeat] transition-colors duration-300";
 const imgImage304 = "/assets/5c1b68c235eb1741.svg";
 const imgPortra2332553ItCopy1 = "/assets/a470a39fcbf86eb5.svg";
 const imgMaskGroup = "/assets/c2755a0e3b05423c.svg";
@@ -713,72 +711,72 @@ export default function Intro() {
                 <p className="leading-[normal]">Особенно если есть шанс по-импровизировать.</p>
               </div>
             </div>
-            <a className="absolute block cursor-pointer drop-shadow-[0px_7.5px_0.825px_#0000007a] h-[251.25px] left-0 top-[530.5px] w-[336px]" data-node-id="1:16124" href="/about">
+            <a className="absolute block cursor-pointer drop-shadow-[0px_7.5px_0.825px_#0000007a] h-[251.25px] left-0 top-[530.5px] w-[336px] [--note-paper:#3b3733] [--note-star:#4a4a4a] [--note-text:#fff] hover:[--note-paper:#ffa435] hover:[--note-star:#fef373] hover:[--note-text:#2f1d0a] focus-visible:[--note-paper:#ffa435] focus-visible:[--note-star:#fef373] focus-visible:[--note-text:#2f1d0a]" data-node-id="1:16124" href="/about">
               <div className="absolute inset-[68.36%_81.03%_0_0.22%]" data-node-id="I1:16124;1:8280">
-                <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085653842} />
+                <span aria-hidden="true" className={aboutNoteTab} />
               </div>
-              <div className="absolute bg-[#3b3733] border-b-[0.75px] border-black border-dashed inset-[0_0_31.64%_2.9%]" data-node-id="I1:16124;1:8281" />
+              <div className="absolute bg-[var(--note-paper)] border-b-[0.75px] border-black border-dashed inset-[0_0_31.64%_2.9%] transition-colors duration-300" data-node-id="I1:16124;1:8281" />
               <div className="absolute inset-[68.36%_81.03%_0_0.22%]" data-node-id="I1:16124;1:8282">
-                <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgRectangle2085653842} />
+                <span aria-hidden="true" className={aboutNoteTab} />
               </div>
               <div className="absolute inset-[68.36%_81.25%_0_0]" data-node-id="I1:16124;1:8283">
-                <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2136140244} />
+                <span aria-hidden="true" className={aboutNoteTab} />
               </div>
-              <p className="[text-underline-position:from-font] [word-break:break-word] absolute decoration-from-font decoration-solid [font-family:var(--face-3270-semi-condensed-condensed)] inset-[25.67%_7.22%_61.19%_9.15%] leading-[normal] not-italic text-[30px] text-left text-white underline whitespace-nowrap" data-node-id="I1:16124;1:8285">
+              <p className="[text-underline-position:from-font] [word-break:break-word] absolute decoration-from-font decoration-solid [font-family:var(--face-3270-semi-condensed-condensed)] inset-[25.67%_7.22%_61.19%_9.15%] leading-[normal] not-italic text-[30px] text-left text-[color:var(--note-text)] underline whitespace-nowrap transition-colors duration-300" data-node-id="I1:16124;1:8285">
                 Больше обо мне !!!!
               </p>
               <div className="absolute contents inset-[68.36%_81.25%_0_0]" data-node-id="I1:16124;1:8286">
                 <div className="absolute inset-[68.36%_81.25%_0_0]" data-node-id="I1:16124;1:8287">
-                  <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2136140244} />
+                  <span aria-hidden="true" className={aboutNoteTab} />
                 </div>
                 <div className="absolute aspect-[16/16] left-[5.8%] overflow-clip right-[85.04%] top-[195.75px]" data-node-id="I1:16124;1:8289" data-name="ph:star-four-fill">
                   <div className="absolute contents inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8290">
                     <div className="absolute inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8291" data-name="Vector">
-                      <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+                      <span aria-hidden="true" className={aboutNoteStar} />
                     </div>
                   </div>
                 </div>
               </div>
               <div className="absolute contents inset-[68.36%_64.06%_0_17.19%]" data-node-id="I1:16124;1:8292">
                 <div className="absolute inset-[68.36%_64.06%_0_17.19%]" data-node-id="I1:16124;1:8293">
-                  <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2136140244} />
+                  <span aria-hidden="true" className={aboutNoteTab} />
                 </div>
                 <div className="absolute aspect-[16/16] left-[22.99%] overflow-clip right-[67.86%] top-[195.75px]" data-node-id="I1:16124;1:8295" data-name="ph:star-four-fill">
                   <div className="absolute contents inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8296">
                     <div className="absolute inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8297" data-name="Vector">
-                      <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+                      <span aria-hidden="true" className={aboutNoteStar} />
                     </div>
                   </div>
                 </div>
               </div>
               <div className="absolute contents inset-[68.36%_47.32%_0_33.93%]" data-node-id="I1:16124;1:8298">
                 <div className="absolute inset-[68.36%_47.32%_0_33.93%]" data-node-id="I1:16124;1:8299">
-                  <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2136140244} />
+                  <span aria-hidden="true" className={aboutNoteTab} />
                 </div>
                 <div className="absolute aspect-[16/16] left-[39.73%] overflow-clip right-[51.12%] top-[195.75px]" data-node-id="I1:16124;1:8301" data-name="ph:star-four-fill">
                   <div className="absolute contents inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8302">
                     <div className="absolute inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8303" data-name="Vector">
-                      <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+                      <span aria-hidden="true" className={aboutNoteStar} />
                     </div>
                   </div>
                 </div>
               </div>
               <div className="absolute contents inset-[68.36%_30.58%_0_50.67%]" data-node-id="I1:16124;1:8304">
                 <div className="absolute inset-[68.36%_30.58%_0_50.67%]" data-node-id="I1:16124;1:8305">
-                  <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2136140244} />
+                  <span aria-hidden="true" className={aboutNoteTab} />
                 </div>
                 <div className="absolute aspect-[16/16] left-[56.47%] overflow-clip right-[34.38%] top-[195.75px]" data-node-id="I1:16124;1:8307" data-name="ph:star-four-fill">
                   <div className="absolute contents inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8308">
                     <div className="absolute inset-[7.32%_12.53%_5.24%_0]" data-node-id="I1:16124;1:8309" data-name="Vector">
-                      <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
+                      <span aria-hidden="true" className={aboutNoteStar} />
                     </div>
                   </div>
                 </div>
               </div>
-              <div className="absolute bg-[#3b3733] content-stretch flex inset-[68.36%_0.01%_0_84.15%] items-center justify-center" data-node-id="I1:16124;1:8310">
+              <div className="absolute bg-[var(--note-paper)] content-stretch flex inset-[68.36%_0.01%_0_84.15%] items-center justify-center transition-colors duration-300" data-node-id="I1:16124;1:8310">
                 <div className="content-stretch flex items-start overflow-clip py-[1.5px] relative shrink-0" data-node-id="I1:16124;1:8311" data-name="ph:star-four-fill">
                   <div className="h-[26.89px] relative shrink-0 w-[26.898px]" data-node-id="I1:16124;1:8312">
-                    <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgGroup2136140245} />
+                    <span aria-hidden="true" className={aboutNoteStar} />
                   </div>
                 </div>
               </div>
