@@ -158,7 +158,6 @@ const imgFrame2136140454 = "/assets/d1315fafbcac624d.svg";
 const imgFrame2136140455 = "/assets/633733050200ff3c.svg";
 const imgFrame2136140456 = "/assets/3bc44d0235931b35.svg";
 const imgLine52 = "/assets/0cbbcad8bef54d08.svg";
-const imgFrame2142289906 = "/assets/426a4d0db1a75ffa.svg";
 const imgLine1 = "/assets/bayer/887d60fc28a225c1.svg";
 const imgLine2 = "/assets/bayer/34995114c21caee9.svg";
 const imgGroup2136140298 = "/assets/bayer/9a808eea189c3028.svg";
@@ -194,22 +193,6 @@ function Frame1({ className, property1 = "Default" }: Frame1Props) {
   );
 }
 
-type Frame2Props = {
-  className?: string;
-  property1?: "1" | "2";
-};
-
-function Frame2({ className, property1 = "2" }: Frame2Props) {
-  const is1 = property1 === "1";
-  return (
-    <div className={className || `bg-[#f0fafb] content-stretch flex h-[46px] items-center overflow-clip p-[10px] relative rounded-[18px] w-[102px] ${is1 ? "" : "justify-end"}`} id={is1 ? "node-1_16416" : "node-1_16414"}>
-      <p className={`[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[24px] text-center tracking-[-1%] whitespace-nowrap ${is1 ? "text-[#757575]" : "text-black"}`} id={is1 ? "node-1_16417" : "node-1_16415"}>
-        Личный кабинет
-      </p>
-    </div>
-  );
-}
-
 type Frame3Props = {
   className?: string;
   property1?: "1" | "2";
@@ -228,7 +211,7 @@ function Frame3({ className, property1 = "2" }: Frame3Props) {
 
 export default function Neiro() {
   return (
-    <div className="bg-[#b6b3b4] content-stretch flex gap-[7.5px] items-start pb-[90px] pt-[160px] relative size-full" data-node-id="1:9792" data-name="neiro" data-portfolio-frame="bayer">
+    <div className="content-stretch flex gap-[7.5px] items-start pb-[90px] pt-[160px] relative size-full" data-node-id="1:9792" data-name="neiro" data-portfolio-frame="bayer">
       <div className="content-stretch flex flex-[1_0_0] flex-col gap-[50px] items-center min-w-px relative" data-node-id="1:9793">
         <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:9794" data-name="block">
           <div className="content-stretch flex flex-col gap-[24px] items-start relative shrink-0 w-full" data-node-id="1:9795" data-name="block">
@@ -253,7 +236,7 @@ export default function Neiro() {
                       </div>
                     </div>
                   </div>
-                  <h1 className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[80.092px] text-center whitespace-nowrap" data-node-id="I1:9797;1:8924">
+                  <h1 className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[80.092px] text-center whitespace-nowrap" data-node-id="I1:9797;1:8924" id="bayer-title">
                     Кардиотека Bayer
                   </h1>
                 </div>
@@ -430,7 +413,7 @@ export default function Neiro() {
           </div>
         </div>
         <div className="content-stretch flex flex-col gap-[36px] items-start px-[147px] relative shrink-0 w-full" data-node-id="1:9808" data-name="block">
-          <h2 className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[60px] text-black tracking-[-1%] w-full" data-node-id="1:9809">
+          <h2 className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[60px] text-black tracking-[-1%] w-full" data-node-id="1:9809" id="bayer-9809">
             Задача
           </h2>
           <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="1:9810" data-name="block">
@@ -6036,45 +6019,9 @@ export default function Neiro() {
               </div>
             </div>
           </div>
-          <div className="absolute bottom-0 h-[17409.7734375px] left-0 pointer-events-none top-[86.25px]" data-node-id="1:10971" data-desktop-only>
-            <div className="content-stretch flex flex-col h-[1081px] items-end justify-end pointer-events-none px-[21px] py-[40px] sticky top-0 w-[1440px]">
-              <div className="content-stretch flex flex-col gap-[19px] items-center justify-center py-[100px] relative shrink-0 w-[102px] pointer-events-auto" data-node-id="1:10972">
-                <a className="block cursor-pointer relative shrink-0 size-[64px]" data-node-id="1:10973" href="/contacts" aria-label="Контакты">
-                  <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgFrame2142289906} />
-                </a>
-                <a className="flex min-h-11 items-center justify-center rounded-[18px] bg-[#f0fafb] p-2.5 text-[24px] text-[#555] font-display" href="#bayer-9813">Главная</a>
-                <a className="bg-[#f0fafb] content-stretch cursor-pointer flex items-center justify-center p-[10px] relative rounded-[18px] shrink-0 w-full" data-node-id="1:10975" href="#bayer-9954">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#757575] text-[24px] text-center tracking-[-1%] whitespace-nowrap" data-node-id="I1:10975;1:16412">
-                    ИИ
-                  </p>
-                </a>
-                <Frame2 className="bg-[#f0fafb] content-stretch cursor-pointer flex h-[46px] items-center overflow-clip p-[10px] relative rounded-[18px] shrink-0 w-[102px]" property1="1" />
-                <a className="bg-[#f0fafb] content-stretch cursor-pointer flex h-[46px] items-center overflow-clip p-[10px] relative rounded-[18px] shrink-0 w-[102px]" data-node-id="1:10977" href="#bayer-10082">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#757575] text-[24px] text-center tracking-[-1%] whitespace-nowrap" data-node-id="I1:10977;1:16417">
-                    Страница экспертов
-                  </p>
-                </a>
-                <a className="bg-[#f0fafb] content-stretch cursor-pointer flex h-[46px] items-center overflow-clip p-[10px] relative rounded-[18px] shrink-0 w-[102px]" data-node-id="1:10978" href="#bayer-10166">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#757575] text-[24px] text-center tracking-[-1%] whitespace-nowrap" data-node-id="I1:10978;1:16417">
-                    Инструмент Диагностика
-                  </p>
-                </a>
-                <a className="bg-[#f0fafb] content-stretch cursor-pointer flex h-[46px] items-center overflow-clip p-[10px] relative rounded-[18px] shrink-0 w-[102px]" data-node-id="1:10979" href="#bayer-10295">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#757575] text-[24px] text-center tracking-[-1%] whitespace-nowrap" data-node-id="I1:10979;1:16417">
-                    Клинические случаи
-                  </p>
-                </a>
-                <a className="bg-[#f0fafb] content-stretch cursor-pointer flex items-center justify-center p-[10px] relative rounded-[18px] shrink-0 w-full" data-node-id="1:10980" href="#bayer-10775">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#757575] text-[24px] text-center tracking-[-1%] whitespace-nowrap" data-node-id="I1:10980;1:16412">
-                    Статьи
-                  </p>
-                </a>
-              </div>
-            </div>
-          </div>
         </div>
         <div className="content-stretch flex flex-col gap-[36px] items-start relative shrink-0 w-[1144px]" data-node-id="1:10981">
-          <h2 className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] min-w-full not-italic relative shrink-0 text-[60px] text-black tracking-[-1%] w-[min-content]" data-node-id="1:10982">
+          <h2 className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] min-w-full not-italic relative shrink-0 text-[60px] text-black tracking-[-1%] w-[min-content]" data-node-id="1:10982" id="bayer-10982">
             Мои другие проекты
           </h2>
           <div className="content-stretch cursor-pointer flex gap-[36px] items-center relative shrink-0" data-node-id="1:10983">

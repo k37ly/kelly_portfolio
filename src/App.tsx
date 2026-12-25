@@ -1,6 +1,7 @@
 import { lazy, Suspense, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent, type ReactNode } from 'react';
 import Home from './frames/home';
 import Projects from './frames/projects';
+import BayerContents from './BayerContents';
 import './portfolio.css';
 
 const pages = {
@@ -10,7 +11,7 @@ const pages = {
   '/contacts': { title: 'Контакты', color: '#1b1a1a', Frame: lazy(() => import('./frames/contacts')) },
   '/case-blue': { title: 'Приложение для нейроинтерфейса', color: '#0b0b17', Frame: lazy(() => import('./frames/blue')) },
   '/case-alice': { title: 'Дом с Алисой', color: '#060d17', Frame: lazy(() => import('./frames/alice')) },
-  '/case-bayer': { title: 'Кардиотека Bayer', color: '#b6b3b4', Frame: lazy(() => import('./frames/bayer')) },
+  '/case-bayer': { title: 'Кардиотека Bayer', color: '#f0fafb', Frame: lazy(() => import('./frames/bayer')) },
   '/flow-blue': { title: 'Пользовательский путь — нейроинтерфейс', color: '#0b0b17', Frame: lazy(() => import('./frames/flowblue')) },
   '/flow-alice': { title: 'Пользовательский путь — Дом с Алисой', color: '#090e1d', Frame: lazy(() => import('./frames/flowalice')) },
 };
@@ -159,10 +160,13 @@ export default function App() {
         </>}
         <Suspense fallback={<p className="px-6 pt-36" role="status">Загрузка страницы…</p>}>
           {Frame ? (
-            <ReferenceFrame key={path} path={path} zoomed={zoomed}>
-              <Frame />
-              <RestoreScroll position={destinationScroll.current} />
-            </ReferenceFrame>
+            <>
+              <ReferenceFrame key={path} path={path} zoomed={zoomed}>
+                <Frame />
+                <RestoreScroll position={destinationScroll.current} />
+              </ReferenceFrame>
+              {path === '/case-bayer' && <BayerContents />}
+            </>
           ) : (
             <>
               <ReferenceFrame path="/"><Home /></ReferenceFrame>
