@@ -1,5 +1,6 @@
 import { FrameImage, LoopingGif, DemoSlot, NdaCoverMark } from '../FrameMedia';
 import { Carousel } from '../Carousel';
+import PortraitSlider from '../PortraitSlider';
 const imgProperty1Default = "/assets/bb6750b1067ed9fe.svg";
 const imgLogo1 = "/assets/0f5b30bb076da3a1.png";
 const imgG43 = "/assets/3c7172ff5f290e64.svg";
@@ -46,9 +47,6 @@ const imgCliktCopy3 = "/assets/58e702c8342e5a2a.png";
 const imgVintagePostageStampBlankTemplateDesignCraftProjects19109580670Photoroom1 = "/assets/d1bd7d077ca6d6f6.png";
 const imgRectangle2085653843 = "/assets/e78cfdecfd573ba9.png";
 const img1181182014RedPushPinPngByBloodywilliamOnClipartLibraryPushPinPng1 = "/assets/0665d00539fc5aea.png";
-const imgImage305 = "/assets/dbd15b0d1badaded.png";
-const imgPortra2332553ItCopy2 = "/assets/afb55f56470ac82c.png";
-const imgPortra23526ItCopy1 = "/assets/35386b3d25b7f08a.png";
 const imgPortrait3467575Copy4 = "/assets/78101bb4972dd03c.png";
 const img1241Y2 = "/assets/efe5a0aad4b1ceb7.png";
 const img3435477351 = "/assets/791a92c874a124ff.png";
@@ -61,11 +59,6 @@ const imgGroup2136140265 = "/assets/76129b453a09dc42.svg";
 const imgVector12 = "/assets/873dcd73a86a3868.svg";
 const aboutNoteTab = "absolute inset-0 bg-[var(--note-paper)] [mask:url('/assets/eb00b903e741aa4b.svg')_center/100%_100%_no-repeat] transition-colors duration-300";
 const aboutNoteStar = "absolute inset-0 bg-[var(--note-star)] [mask:url('/assets/d949af2c43e00832.svg')_center/100%_100%_no-repeat] transition-colors duration-300";
-const imgImage304 = "/assets/5c1b68c235eb1741.svg";
-const imgPortra2332553ItCopy1 = "/assets/a470a39fcbf86eb5.svg";
-const imgMaskGroup = "/assets/c2755a0e3b05423c.svg";
-const imgEllipse7033 = "/assets/76c0ad001023f8ed.svg";
-const imgPhStarFourFill = "/assets/972d2e22e7bd12f9.svg";
 const imgVector11 = "/assets/7e203474cfc3d578.svg";
 const imgPhStarFourFill1 = "/assets/96b89032ffbcf0c8.svg";
 const imgPhStarFourFill2 = "/assets/bc99d835c2e5c104.svg";
@@ -790,40 +783,7 @@ export default function Intro() {
             </a>
           </div>
           <div className="absolute h-[144px] left-[537.5px] opacity-28 top-[424.25px] w-[97.454px]" data-node-id="1:16125" data-name="зуб_активный7" />
-          <div className="drop-shadow-[0px_3px_1.5px_#00000085] h-[581.25px] relative shrink-0 w-[531px]" data-node-id="1:16126">
-            <div className="absolute contents left-[-15px] top-0" data-node-id="I1:16126;1:8195" data-name="Mask group">
-              <div className="absolute h-[580.5px] left-[-110.25px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[95.25px_11.25px] mask-size-[535.5px_548.25px] top-[-11.25px] w-[752.736px]" data-node-id="I1:16126;1:8197" style={{ maskImage: `url("${imgImage304}")` }} data-name="image 304">
-                <FrameImage alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImage305} />
-              </div>
-            </div>
-            <div className="absolute contents inset-[10.97%_10.59%_12.9%_5.65%]" data-node-id="I1:16126;1:8198">
-              <div className="absolute aspect-[75/607] left-0 mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[30px_24px] mask-size-[444.75px_442.5px] right-[89.41%] top-[39.75px]" data-node-id="I1:16126;1:8200" style={{ maskImage: `url("${imgPortra2332553ItCopy1}")` }} data-name="portra2332553it copy 1">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                  <FrameImage alt="" className="absolute h-[99.94%] left-0 max-w-none top-0 w-[892.06%]" src={imgPortra2332553ItCopy2} />
-                </div>
-              </div>
-              <div className="absolute aspect-[633/607] left-[10.59%] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-26.25px_24px] mask-size-[444.75px_442.5px] right-0 top-[39.75px]" data-node-id="I1:16126;1:8202" style={{ maskImage: `url("${imgPortra2332553ItCopy1}")` }} data-name="portra23526it copy 1">
-                <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                  <FrameImage alt="" className="absolute h-[99.94%] left-[-11.85%] max-w-none top-0 w-[105.69%]" src={imgPortra23526ItCopy1} />
-                </div>
-              </div>
-              <div className="absolute h-[442.5px] left-[30px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-size-[444.75px_442.5px] top-[63.75px] w-[444.75px]" data-node-id="I1:16126;1:8203" style={{ maskImage: `url("${imgPortra2332553ItCopy1}")` }} data-name="Mask group">
-                <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgMaskGroup} />
-              </div>
-            </div>
-            <div className="absolute left-[30px] size-[442.5px] top-[63.75px]" data-node-id="I1:16126;1:8206">
-              <div className="absolute inset-[-3.26%_-3.66%_-4.21%_-3.72%]">
-                <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse7033} />
-              </div>
-            </div>
-            <div className="absolute bg-[#3b3733] inset-[96.39%_13.98%_0.77%_10.59%]" data-node-id="I1:16126;1:8207" />
-            <div className="absolute inset-[96.39%_84.32%_0.77%_10.59%]" data-node-id="I1:16126;1:8208" style={{ backgroundImage: "linear-gradient(90.22842623355287deg, rgb(94, 79, 89) 0.12152%, rgb(91, 78, 87) 40.503%, rgb(120, 68, 15) 87.847%)" }} />
-            <div className="absolute cursor-pointer left-[36.75px] size-[93.75px] top-[521.25px]" data-node-id="I1:16126;1:8209" data-name="ph:star-four-fill">
-              <div className="absolute inset-[0_0_-0.12%_0]">
-                <FrameImage alt="" className="block max-w-none size-full" src={imgPhStarFourFill} />
-              </div>
-            </div>
-          </div>
+          <PortraitSlider />
           <div className="absolute flex h-[153.75px] items-center justify-center left-[728.5px] top-[328.25px] w-[168.629px]" data-node-id="1:16127">
             <div className="-scale-y-100 flex-none rotate-180">
               <div className="h-[153.75px] relative w-[168.629px]" data-name="portrait3467575 copy 4">
