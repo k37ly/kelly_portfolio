@@ -1,6 +1,6 @@
-import { FrameImage, LoopingGif, DemoSlot } from '../FrameMedia';
+import { useState } from 'react';
+import { FrameImage } from '../FrameMedia';
 const imgProperty1Default = "/assets/bb6750b1067ed9fe.svg";
-const img94C84Be3F692A2810F34A0C1Ed093708437Dfaf492Fe94162A58ECf6C81160F6B1Copy1 = "/assets/6fa16fa9f9ce0bff.png";
 const imgVector = "/assets/59ac4bc5360dcd9c.svg";
 const imgVector1 = "/assets/e6099a3dd9e4e618.svg";
 
@@ -36,19 +36,34 @@ function Frame1({ className, property1 = "Default" }: Frame1Props) {
 }
 
 export default function Contacts() {
+  const [pinned, setPinned] = useState(false);
+
   return (
-    <div className="bg-black content-stretch flex flex-col gap-[351.75px] items-center pb-[90px] pt-[160px] px-[106.5px] relative size-full" data-node-id="1:16719" data-name="contacts" data-portfolio-frame="contacts">
-      
+    <div className="group/contacts bg-black content-stretch flex flex-col gap-[351.75px] items-center overflow-clip pb-[90px] pt-[160px] px-[106.5px] relative size-full" data-node-id="1:16719" data-name="contacts" data-portfolio-frame="contacts" data-box-pinned={pinned}>
+      <div
+        id="contacts-hire-me"
+        data-node-id="1:16722"
+        className="pointer-events-none absolute -right-[85px] top-[353px] w-[564px] translate-x-[400px] transition-transform duration-500 ease-out motion-reduce:transition-none group-data-[box-pinned=true]/contacts:translate-x-0 group-has-[a:focus-visible]/contacts:translate-x-0 [@media(hover:hover)]:group-has-[[data-box-trigger]:hover]/contacts:translate-x-0 max-[700px]:-right-[48px] max-[700px]:top-[460px] max-[700px]:w-[400px] max-[700px]:translate-x-[292px]"
+      >
+        <FrameImage
+          alt="Кот в картонной коробке с табличкой «Hire me?»"
+          className="block aspect-[3008/2832] w-full object-contain"
+          loading="eager"
+          src="/assets/contact-hire-me.webp"
+        />
+      </div>
+      <button
+        type="button"
+        data-box-trigger
+        aria-label="Показать коробку с котом"
+        aria-controls="contacts-hire-me"
+        aria-pressed={pinned}
+        onClick={() => setPinned((value) => !value)}
+        className="absolute right-0 top-[570px] z-10 h-[185px] w-[max(50px,calc(44px/var(--frame-scale,1)))] cursor-pointer rounded-l-lg focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#ffa435] max-[700px]:top-[586px] max-[700px]:h-[145px]"
+      />
       <div className="content-stretch flex flex-col gap-[67.5px] items-center relative shrink-0 w-full" data-node-id="1:16721">
-        <div className="absolute h-[531px] left-[786.75px] top-[197.25px] w-[1039.5px]" data-node-id="1:16722" data-name="94c84be3f692a2810f34a0c1ed093708_43кнууне7dfaf49-2fe9-4162-a58e-cf6c81160f6b (1) copy 2">
-          <div className="absolute inset-[0_0.87%_0_44.88%]" data-node-id="I1:16722;1:8389" data-name="94c84be3f692a2810f34a0c1ed093708_43кнууне7dfaf49-2fe9-4162-a58e-cf6c81160f6b (1) copy 1">
-            <div className="absolute inset-0 overflow-hidden pointer-events-none">
-              <FrameImage alt="" className="absolute h-[143.5%] left-[-1.4%] max-w-none top-[-13.84%] w-[108.84%]" src={img94C84Be3F692A2810F34A0C1Ed093708437Dfaf492Fe94162A58ECf6C81160F6B1Copy1} />
-            </div>
-          </div>
-        </div>
         <div className="content-stretch flex flex-col gap-[70.5px] items-start relative shrink-0" data-node-id="1:16723">
-          <div className="content-stretch flex gap-[11.632px] items-center relative shrink-0" data-node-id="1:16724">
+          <div className="content-stretch flex gap-[11.632px] items-center relative shrink-0" data-node-id="1:16724" data-box-trigger>
             <div className="h-[130.355px] relative shrink-0 w-[148.372px]" data-node-id="1:16725" data-name="Vector">
               <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector} />
             </div>
@@ -56,12 +71,12 @@ export default function Contacts() {
               <p className="leading-[normal] relative shrink-0" data-node-id="1:16727">
                 Телеграмм:
               </p>
-              <a className="block cursor-pointer leading-[0] relative shrink-0" href="https://t.me/K37ly" data-node-id="1:16728" target="_blank" rel="noopener noreferrer">
+              <a className="flex min-h-[max(44px,calc(44px/var(--frame-scale,1)))] cursor-pointer items-center rounded-sm relative shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ffa435]" href="https://t.me/K37ly" data-node-id="1:16728" target="_blank" rel="noopener noreferrer">
                 <p className="leading-[normal]">@K37LY</p>
               </a>
             </div>
           </div>
-          <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-node-id="1:16729">
+          <div className="content-stretch flex gap-[12px] items-center relative shrink-0 w-full" data-node-id="1:16729" data-box-trigger>
             <div className="relative shrink-0 size-[130.356px]" data-node-id="1:16730" data-name="Vector">
               <div className="absolute inset-[-2.88%]">
                 <FrameImage alt="" className="block max-w-none size-full" src={imgVector1} />
@@ -71,7 +86,7 @@ export default function Contacts() {
               <p className="relative shrink-0" data-node-id="1:16732">
                 Номер:
               </p>
-              <a className="relative shrink-0" data-node-id="1:16733" href="tel:+79855453875">
+              <a className="flex min-h-[max(44px,calc(44px/var(--frame-scale,1)))] items-center rounded-sm relative shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#ffa435]" data-node-id="1:16733" href="tel:+79855453875">
                 +8 985 545 38-75
               </a>
             </div>
