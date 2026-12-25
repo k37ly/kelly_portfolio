@@ -1,5 +1,5 @@
 import { useId, useState, type ComponentPropsWithoutRef } from 'react';
-import { FrameImage, LoopingGif, DemoSlot } from '../FrameMedia';
+import { FrameImage, LoopingGif, DemoSlot, NdaCoverMark } from '../FrameMedia';
 
 const demoPhoneMotion = '[transition:transform_1022ms_cubic-bezier(0.16,1,0.3,1)] group-hover/blue-phone:[transform:translateY(var(--phone-zoom-offset,-28px))_scale(1.32)] group-focus-visible/blue-phone:[transform:translateY(var(--phone-zoom-offset,-28px))_scale(1.32)] motion-reduce:transition-none';
 
@@ -2028,8 +2028,9 @@ export default function Neiro() {
                     <div className="blur-[85.097px] h-[899.777px] relative w-[461.777px]" style={{ backgroundImage: "linear-gradient(71.3347419326449deg, rgba(62, 32, 136, 0) 26.16%, rgba(109, 56, 238, 0.18) 81.505%)" }} />
                   </div>
                 </div>
-                <div className="content-stretch flex items-center relative shrink-0" data-node-id="I1:9505;1:8533">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[60px] text-center text-shadow-[0_0.08em_0.16em_#000c] w-[729.583px]" data-node-id="I1:9505;1:8534">
+                <div className="relative z-10 flex w-full max-w-[800px] shrink-0 items-start gap-[0.25em] text-[60px]" data-node-id="I1:9505;1:8533">
+                  <NdaCoverMark />
+                  <p className="min-w-0 flex-1 [overflow-wrap:anywhere] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] text-left text-[#f2f2f2] text-shadow-[0_0.08em_0.16em_#000c]" data-node-id="I1:9505;1:8534">
                     Приложение для нейроинтерфейса
                   </p>
                 </div>

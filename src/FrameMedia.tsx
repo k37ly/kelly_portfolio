@@ -10,6 +10,17 @@ export function FrameImage({ alt = '', className, loading = 'lazy', ...props }: 
   return <img {...props} alt={alt} className={className} loading={loading} decoding="async" onError={() => setFailed(true)} />;
 }
 
+export function NdaCoverMark() {
+  return (
+    <FrameImage
+      src="/assets/45ddf59b4ca27261.svg"
+      alt="НДА"
+      loading="eager"
+      className="mt-[0.12em] size-[0.89em] shrink-0 brightness-[1.6]"
+    />
+  );
+}
+
 export function LoopingGif({ altText, ...props }: ImageProps & { altText: string }) {
   const [reduceMotion, setReduceMotion] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches);
   useEffect(() => {

@@ -24,16 +24,12 @@
 [data-node-id="1:16124"]:hover { filter: brightness(1.14) drop-shadow(0 7.5px 1.5px #0008); }
 [data-node-id="1:16094"], [data-node-id="1:16097"], [data-node-id="1:16100"], [data-node-id="1:16108"] { display: block; }
 .home-slide { zoom: 0.727; }
-:is([data-node-id="1:16740"], [data-node-id="1:16847"]) [data-name="image 112"] {
-  visibility: hidden;
-}
 [data-node-id="1:16750"] :is([data-node-id$=";1:8523"], [data-node-id$=";1:8526"]) { opacity: 0.25; }
 [data-node-id="1:16750"] [data-node-id$=";1:8535"],
 :is([data-node-id="1:16761"], [data-node-id="1:7733"]) [data-node-id$=";1:8925"] { opacity: 0; }
 :is([data-node-id$=";1:8523"], [data-node-id$=";1:8526"], [data-node-id$=";1:8535"], [data-node-id$=";1:8925"]) {
   transition: opacity 300ms ease-out;
 }
-:is([data-node-id="1:16739"], .home-carousel a):is(:hover, :focus-visible) [data-name="image 112"] { visibility: visible; }
 :is([data-node-id="1:16749"], [data-node-id="1:16760"], .home-carousel a):is(:hover, :focus-visible)
   :is([data-node-id$=";1:8523"], [data-node-id$=";1:8526"], [data-node-id$=";1:8535"], [data-node-id$=";1:8925"]) { opacity: 1; }
 .flow-controls {

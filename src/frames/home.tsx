@@ -1,4 +1,4 @@
-import { FrameImage, LoopingGif, DemoSlot } from '../FrameMedia';
+import { FrameImage, LoopingGif, DemoSlot, NdaCoverMark } from '../FrameMedia';
 import { Carousel } from '../Carousel';
 const imgProperty1Default = "/assets/bb6750b1067ed9fe.svg";
 const imgLogo1 = "/assets/0f5b30bb076da3a1.png";
@@ -292,8 +292,9 @@ function Shablon1({ className, property1 = "_2" }: Shablon1Props) {
               <div className="blur-[88.983px] h-[940.863px] relative w-[482.863px]" style={{ backgroundImage: "linear-gradient(71.33474126554025deg, rgba(62, 32, 136, 0) 26.16%, rgba(109, 56, 238, 0.18) 81.505%)" }} />
             </div>
           </div>
-          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I1:16845;1:8533">
-            <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[83.749px] text-center text-shadow-[0_0.08em_0.16em_#000c] w-[762.897px]" data-node-id="I1:16845;1:8534">
+          <div className="relative z-10 flex w-full shrink-0 items-start gap-[0.25em] text-[83.749px]" data-node-id="I1:16845;1:8533">
+            <NdaCoverMark />
+            <p className="min-w-0 flex-1 [overflow-wrap:anywhere] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] text-left text-[#f2f2f2] text-shadow-[0_0.08em_0.16em_#000c]" data-node-id="I1:16845;1:8534">
               Приложение для нейроинтерфейса
             </p>
           </div>
