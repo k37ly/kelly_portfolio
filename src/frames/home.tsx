@@ -646,7 +646,7 @@ export default function Intro() {
             </div>
           </div>
         </div>
-        <div className="absolute contents h-[750.095px] left-[-184.5px] top-[1238px] w-[710.014px]" data-node-id="1:16097" data-name="Mask group">
+        <div className="pointer-events-none absolute bottom-0 left-[-184.5px] top-[1238px] w-[710.014px] [clip-path:inset(-100vmax_-100vmax_0)]" data-node-id="1:16097" data-name="Mask group">
           <div className="absolute flex h-[881.802px] items-center justify-center left-[-106.49px] top-[-44.32px] w-[678.314px]" data-node-id="1:16099">
             <div className="flex-none rotate-[-32.61deg]">
               <div className="h-[900px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[-3.556px_116.02px] mask-size-[703.628px_743.231px] relative w-[229.481px]" style={{ maskImage: `url("${img15536C6A6Cb04D6F3412B05058A63F5F2}")` }} data-name="15536c6a6cb04d6f3412b05058a63f5f 2">
@@ -835,11 +835,17 @@ export default function Intro() {
               </div>
             </div>
           </div>
-          <div className="absolute h-[407px] left-[871.5px] top-[567.5px] w-[493px]" data-node-id="1:16129" data-name="1241y 2">
+          <a
+            className="absolute z-10 block h-[407px] w-[493px] cursor-pointer left-[871.5px] top-[567.5px] transition-[filter] duration-300 hover:[filter:brightness(1.2)_drop-shadow(0_0_5px_#fef373)_drop-shadow(0_0_16px_#fef373a6)] focus-visible:[filter:brightness(1.2)_drop-shadow(0_0_5px_#fef373)_drop-shadow(0_0_16px_#fef373a6)] focus-visible:outline-[#fef373] motion-reduce:transition-none"
+            data-node-id="1:16129"
+            data-name="1241y 2"
+            href="https://youtu.be/24TEHO-jDP4?si=69-yUbmvogK9WUyQ"
+            aria-label="Кассета: смотреть анимационное портфолио на YouTube"
+          >
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
               <FrameImage alt="" className="absolute h-[211.55%] left-[-40.77%] max-w-none top-[-58.97%] w-[174.65%]" src={img1241Y2} />
             </div>
-          </div>
+          </a>
           <div className="absolute flex h-[64.692px] items-center justify-center left-[829.5px] top-[581.5px] w-[72px]" data-node-id="1:16130">
             <div className="flex-none rotate-[-66.66deg]">
               <div className="h-[59px] relative w-[45px]" data-name="343547735 1">
