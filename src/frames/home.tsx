@@ -667,7 +667,7 @@ export default function Intro() {
         <div className="absolute contents left-[357.75px] size-[352.003px] top-[1444.25px]" data-node-id="1:16108">
           <div className="absolute flex items-center justify-center left-0 size-[352.003px] top-0" data-node-id="1:16109">
             <div className="flex-none rotate-[-22.97deg]">
-              <div className="relative shadow-[0px_10.5px_3px_0px_#0000005e] size-[268.5px]" data-name="vintage-postage-stamp-blank-template-design-craft-projects_191095-80670-Photoroom 1">
+              <div className="relative size-[268.5px]" data-name="vintage-postage-stamp-blank-template-design-craft-projects_191095-80670-Photoroom 1">
                 <FrameImage alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgVintagePostageStampBlankTemplateDesignCraftProjects19109580670Photoroom1} />
               </div>
             </div>
