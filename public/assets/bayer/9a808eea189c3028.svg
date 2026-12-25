@@ -1,0 +1,38 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1073.11" height="502.143" viewBox="0 0 1073.11 502.143" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 2136140298">
+<g id="Ellipse 387" filter="url(#filter0_f_0_3139)">
+<circle cx="438.046" cy="268.203" r="85.3643" fill="#0C152E"/>
+</g>
+<g id="Ellipse 376" filter="url(#filter1_f_0_3139)">
+<circle cx="227.589" cy="274.554" r="109.438" fill="url(#paint0_radial_0_3139)" fill-opacity="0.5"/>
+</g>
+<g id="Ellipse 385" filter="url(#filter2_f_0_3139)">
+<circle cx="845.521" cy="227.589" r="109.438" fill="url(#paint1_radial_0_3139)" fill-opacity="0.5"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_3139" x="204.992" y="35.1497" width="466.107" height="466.107" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="73.8446" result="effect1_foregroundBlur_0_3139"/>
+</filter>
+<filter id="filter1_f_0_3139" x="0" y="46.9648" width="455.178" height="455.178" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="59.0756" result="effect1_foregroundBlur_0_3139"/>
+</filter>
+<filter id="filter2_f_0_3139" x="617.932" y="0" width="455.178" height="455.178" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="59.0756" result="effect1_foregroundBlur_0_3139"/>
+</filter>
+<radialGradient id="paint0_radial_0_3139" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(227.589 274.554) rotate(90) scale(109.438)">
+<stop stop-color="#3D5EFF"/>
+<stop offset="1" stop-color="#050313"/>
+</radialGradient>
+<radialGradient id="paint1_radial_0_3139" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(845.521 227.589) rotate(90) scale(109.438)">
+<stop stop-color="#3D5EFF"/>
+<stop offset="1" stop-color="#050313"/>
+</radialGradient>
+</defs>
+</svg>

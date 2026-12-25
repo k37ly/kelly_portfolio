@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="648.001" height="668.742" viewBox="0 0 648.001 668.742" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Shape">
+<mask id="mask0_0_3475" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="649" height="669">
+<g id="Rotation">
+<g id="Gradient">
+<g clip-path="url(#paint0_angular_0_3475_clip_path)" data-figma-skip-parse="true"><g transform="matrix(0 -0.37431 0.362701 0 324 334.371)"><foreignObject x="-895.603" y="-895.603" width="1791.21" height="1791.21"><div xmlns="http://www.w3.org/1999/xhtml" style="background:conic-gradient(from 90deg,rgba(255, 255, 255, 0) 0deg,rgba(255, 255, 255, 0) 180.864deg,rgba(255, 255, 255, 1) 360deg);height:100%;width:100%;opacity:1"></div></foreignObject></g></g><rect width="648.001" height="668.742" data-figma-gradient-fill="{&#34;type&#34;:&#34;GRADIENT_ANGULAR&#34;,&#34;stops&#34;:[{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:1.0,&#34;b&#34;:1.0,&#34;a&#34;:0.0},&#34;position&#34;:0.0},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:1.0,&#34;b&#34;:1.0,&#34;a&#34;:0.0},&#34;position&#34;:0.50240004062652588},{&#34;color&#34;:{&#34;r&#34;:1.0,&#34;g&#34;:1.0,&#34;b&#34;:1.0,&#34;a&#34;:1.0},&#34;position&#34;:1.0}],&#34;transform&#34;:{&#34;m00&#34;:1.7140966651705419e-13,&#34;m01&#34;:725.40106201171875,&#34;m02&#34;:-38.700054168701172,&#34;m10&#34;:-748.61950683593750,&#34;m11&#34;:-1.9433028320206547e-13,&#34;m12&#34;:708.68078613281250},&#34;opacity&#34;:1.0,&#34;blendMode&#34;:&#34;NORMAL&#34;,&#34;stopsVar&#34;:[],&#34;visible&#34;:true}"/>
+</g>
+</g>
+</mask>
+<g mask="url(#mask0_0_3475)">
+<path id="Path" d="M500.04 180.249C456.36 135.586 385.54 135.586 341.859 180.249L324.434 198.066C324.196 198.31 323.804 198.31 323.566 198.066L306.141 180.249C262.461 135.586 191.641 135.586 147.96 180.249C104.28 224.912 104.28 297.326 147.96 341.989L310.115 507.793C317.733 515.582 330.267 515.582 337.885 507.793L500.04 341.989C543.72 297.326 543.72 224.912 500.04 180.249Z" stroke-width="23.3871" stroke="#7137FF"/>
+</g>
+</g>
+<defs>
+<clipPath id="paint0_angular_0_3475_clip_path"><rect width="648.001" height="668.742"/></clipPath></defs>
+</svg>

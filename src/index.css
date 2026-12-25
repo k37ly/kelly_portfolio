@@ -1,9 +1,55 @@
 @import 'tailwindcss';
 
+@theme {
+  --font-display: "3270 Semi-Condensed:Condensed", "IBM 3270 Semi-Condensed", monospace;
+}
+
+@font-face {
+  font-family: "IBM 3270 Semi-Condensed";
+  src: url("/fonts/3270SemiCondensed-Regular.woff") format("woff");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+@font-face { font-family: "Noto Sans Math:Regular"; src: url("https://static.figma.com/font/NotoSansMath-Regular_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols2:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols2-Regular_5") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans Symbols:Regular"; src: url("https://static.figma.com/font/NotoSansSymbols-VF_2") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans:Regular"; src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Onest:Medium"; src: url("https://static.figma.com/font/Onest_wght__1") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "Onest:Regular"; src: url("https://static.figma.com/font/Onest_wght__1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter:Regular"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter:Light"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 300; font-display: swap; }
+@font-face { font-family: "Inter:Medium"; src: url("https://static.figma.com/font/Inter_1") format("woff2"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: "SF Pro:Regular"; src: url("https://static.figma.com/font/SF-Pro_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: "SF Pro:Light"; src: url("https://static.figma.com/font/SF-Pro_1") format("woff2"); font-style: normal; font-weight: 274; font-display: swap; }
+@font-face { font-family: "SF Pro:Semibold"; src: url("https://static.figma.com/font/SF-Pro_1") format("woff2"); font-style: normal; font-weight: 590; font-display: swap; }
+@font-face { font-family: "SF Pro:Medium"; src: url("https://static.figma.com/font/SF-Pro_1") format("woff2"); font-style: normal; font-weight: 510; font-display: swap; }
+@font-face { font-family: "SF Pro:Ultralight"; src: url("https://static.figma.com/font/SF-Pro_1") format("woff2"); font-style: normal; font-weight: 30; font-display: swap; }
+@font-face { font-family: "Forum:Regular"; src: url("https://static.figma.com/font/Forum-Regular_1") format("woff2"); font-style: normal; font-weight: 400; font-display: swap; }
+
 @layer base {
   html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(clamp(58px, 7.8125vw, 112.5px) + 12px);
+  }
+
+  :root {
+    --face-3270-semi-condensed-condensed: var(--font-display);
+    --face-red-october-regular: "Red October:Regular", "IBM 3270 Semi-Condensed", monospace;
+    --face-onest-regular: "Onest:Regular", Arial, sans-serif;
+    --face-onest-medium: "Onest:Medium", Arial, sans-serif;
+    --face-inter-regular: "Inter:Regular", Arial, sans-serif;
+    --face-inter-light: "Inter:Light", Arial, sans-serif;
+    --face-sf-pro-regular: "SF Pro:Regular", system-ui, sans-serif;
+    --face-sf-pro-semibold: "SF Pro:Semibold", system-ui, sans-serif;
+    --face-helvetica-regular: "Helvetica:Regular", Arial, sans-serif;
+    --face-yandex-sans-text-regular: "Yandex Sans Text:Regular", var(--face-onest-regular);
+    --face-yandex-sans-text-medium: "Yandex Sans Text:Medium", var(--face-onest-medium);
+    --face-aa-stetica-regular: "AA Stetica:Regular", var(--face-onest-regular);
+    --face-aa-stetica-medium: "AA Stetica:Medium", var(--face-onest-medium);
+    --face-forum-regular: "Forum:Regular", Georgia, serif;
   }
 
   :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
