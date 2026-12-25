@@ -37,6 +37,21 @@
   font-size: clamp(16px, 2.083vw, 30px);
 }
 
+@media (max-width: 1000px) {
+  :is([data-node-id="1:9624"], [data-node-id="1:9637"], [data-node-id="1:9650"], [data-node-id="1:9761"], [data-node-id="1:9770"]) {
+    width: 1144px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  :is([data-node-id="1:9625"], [data-node-id="1:9643"], [data-node-id="1:9651"], [data-node-id="1:9764"], [data-node-id="1:9771"]) {
+    width: 100%;
+    height: auto;
+  }
+  :is([data-node-id="1:9626"], [data-node-id="1:9644"], [data-node-id="1:9652"], [data-node-id="1:9772"]) {
+    min-height: 208px;
+  }
+}
+
 @media (max-width: 700px) {
   [data-portfolio-frame="projects"] { min-height: 100dvh; padding: 142px 40px 78px; }
   [data-node-id="1:16738"], [data-node-id="1:16759"] { flex-direction: column; align-items: center; gap: 66px; }

@@ -1,4 +1,4 @@
-import { useId, useState, type ComponentPropsWithoutRef } from 'react';
+import { useId, useRef, useState, type ComponentPropsWithoutRef } from 'react';
 import { FrameImage, LoopingGif, DemoSlot, NdaCoverMark } from '../FrameMedia';
 
 const demoPhoneMotion = '[transition:transform_1022ms_cubic-bezier(0.16,1,0.3,1)] group-hover/blue-phone:[transform:translateY(var(--phone-zoom-offset,-28px))_scale(1.32)] group-focus-visible/blue-phone:[transform:translateY(var(--phone-zoom-offset,-28px))_scale(1.32)] motion-reduce:transition-none';
@@ -534,38 +534,67 @@ function Component({ className, property1 = "Default" }: ComponentProps) {
   );
 }
 
-type VisualProps = {
-  className?: string;
-  property1?: "Default";
+const solutionCopy = {
+  summary: 'Мы не показываем пользователю заумные таблицы. Вместо этого мы даем ему понятную картинку его состояния прямо сейчас и сразу говорим конкретными словами, что нужно делать. Всё просто и без лишней головной боли.',
+  focus: 'Мы создали особый режим для работы. Он похож на известную технику «Помодоро» (когда чередуются отрезки работы и отдыха), но работает гораздо умнее. Обычный таймер просто отсчитывает минуты, а наша система следит за реальным состоянием человека по сигналам мозга. Она сама определяет, когда вы устали и пора сделать перерыв, а когда вы способны работать продуктивно. Например, если устройство видит, что уровень концентрации упал, оно не предлагает вам «силой» доделывать задачу, а советует переключиться на более лёгкую или сделать внеочередной отдых.',
+  rhythm: 'Мы предлагаем пользователю носить специальное устройство по 15 минут три раза в день (утром, днём и вечером) в течение одной недели. За это время гаджет измерит нужные показатели, обработает их и покажет вам понятную картинку-график. На этом графике будет видно, в какие часы ваш организм готов работать, когда ему лучше отдохнуть, а когда — придумывать что-то новое.',
+  exercises: 'Мы сделали так, чтобы человек видел свой прогресс прямо во время выполнения упражнения. В приложении есть две простые игры-визуализации, которые показывают состояние организма в реальном времени:',
 };
 
-function Visual({ className, property1 = "Default" }: VisualProps) {
-  return (
-    <div className={className || "bg-[#020010] content-stretch flex flex-col gap-[10px] h-[250.5px] items-center overflow-clip px-[87px] py-[21px] relative rounded-[30px] w-[456px]"} data-node-id="1:13084">
-      <p className="absolute left-[24px] text-[20px] text-white top-[272px] w-[408px]" data-node-id="1:13085">
-        Мы сделали так, чтобы человек видел свой прогресс прямо во время выполнения упражнения. В приложении есть две простые игры-визуализации, которые показывают состояние организма в реальном времени:
-      </p>
-      <p className="absolute left-[87px] text-[#b8bae0] text-[30px] top-[108px] w-[282px]" data-node-id="1:13086">
-        Как решаем проблему
-      </p>
-    </div>
-  );
-}
+function SolutionCard({ id, solution }: { id: string; solution: keyof typeof solutionCopy }) {
+  const textId = useId();
+  const [hovered, setHovered] = useState(false);
+  const [pinned, setPinned] = useState(false);
+  const expanded = hovered || pinned;
+  const toggle = useRef<HTMLButtonElement>(null);
 
-type Visual1Props = {
-  className?: string;
-  property1?: "Default";
-};
+  function close() {
+    setHovered(false);
+    setPinned(false);
+  }
 
-function Visual1({ className, property1 = "Default" }: Visual1Props) {
   return (
-    <div className={className || "bg-[#020010] content-stretch flex flex-col gap-[10px] h-[250.5px] items-center overflow-clip px-[87px] py-[21px] relative rounded-[30px] w-[456px]"} data-node-id="1:13074">
-      <p className="absolute left-[24px] text-[20px] text-white top-[272px] w-[408px]" data-node-id="1:13075">
-        Мы сделали так, чтобы человек видел свой прогресс прямо во время выполнения упражнения. В приложении есть две простые игры-визуализации, которые показывают состояние организма в реальном времени:
-      </p>
-      <p className="absolute left-[87px] text-[#b8bae0] text-[30px] top-[108px] w-[282px]" data-node-id="1:13076">
+    <div
+      data-node-id={id}
+      data-solution-card
+      className="relative h-[250.5px] w-[456px] shrink-0 overflow-clip rounded-[30px] bg-[#020010] text-white max-[1000px]:h-[calc(180px/var(--frame-scale))] max-[1000px]:w-full"
+      onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovered(true); }}
+      onPointerLeave={() => setHovered(false)}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape' && expanded) {
+          close();
+          toggle.current?.focus({ preventScroll: true });
+        }
+      }}
+    >
+      <button
+        ref={toggle}
+        type="button"
+        aria-label={expanded ? 'Свернуть описание решения' : 'Как решаем проблему'}
+        aria-expanded={expanded}
+        aria-controls={textId}
+        className={`absolute right-0 top-0 z-10 cursor-pointer rounded-[inherit] focus-visible:-outline-offset-4 focus-visible:outline-[#b8bae0] ${expanded ? 'grid h-[calc(44px/var(--frame-scale))] w-[calc(44px/var(--frame-scale))] place-items-center text-[#b8bae0]' : 'size-full'}`}
+        onClick={() => { if (expanded) close(); else setPinned(true); }}
+      >
+        {expanded && <span aria-hidden="true" className="text-[calc(22px/var(--frame-scale))]">×</span>}
+      </button>
+      <span
+        aria-hidden="true"
+        className={`pointer-events-none absolute inset-0 grid place-items-center px-4 text-center text-[30px] text-[#b8bae0] transition-[translate,opacity] duration-[450ms] ease-in-out motion-reduce:transition-none max-[1000px]:text-[calc(20px/var(--frame-scale))] ${expanded ? '-translate-y-full opacity-0' : 'translate-y-0 opacity-100'}`}
+      >
         Как решаем проблему
-      </p>
+      </span>
+      <div
+        id={textId}
+        inert={!expanded}
+        tabIndex={expanded ? 0 : -1}
+        role="region"
+        aria-label="Описание решения"
+        onFocus={() => setPinned(true)}
+        className={`absolute inset-0 overflow-y-auto [scrollbar-color:#67698a_transparent] [scrollbar-width:thin] px-6 py-5 pr-[max(24px,calc(44px/var(--frame-scale)))] text-[20px] leading-[1.4] transition-transform duration-[450ms] ease-in-out focus-visible:-outline-offset-4 focus-visible:outline-2 focus-visible:outline-[#b8bae0] motion-reduce:transition-none max-[1000px]:py-[calc(14px/var(--frame-scale))] max-[1000px]:pl-[calc(16px/var(--frame-scale))] max-[1000px]:text-[calc(16px/var(--frame-scale))] ${expanded ? 'translate-y-0' : 'translate-y-full'}`}
+      >
+        <p>{solutionCopy[solution]}</p>
+      </div>
     </div>
   );
 }
@@ -746,42 +775,6 @@ function Component1({ className, property1 = "Default" }: Component1Props) {
           </div>
         </div>
       </div>
-    </div>
-  );
-}
-
-type Visual2Props = {
-  className?: string;
-  property1?: "Default";
-};
-
-function Visual2({ className, property1 = "Default" }: Visual2Props) {
-  return (
-    <div className={className || '[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] w-[456px]'} data-node-id="1:13042">
-      <p className="absolute bg-clip-text bg-gradient-to-b from-white left-[24px] text-[20px] text-[transparent] to-[#00000000] top-[272px] w-[408px]" data-node-id="1:13043">
-        Мы предлагаем пользователю носить специальное устройство по 15 минут три раза в день (утром, днём и вечером) в течение одной недели. За это время гаджет измерит нужные показатели, обработает их и покажет вам понятную картинку-график. На этом графике будет видно, в какие часы ваш организм готов работать, когда ему лучше отдохнуть, а когда — придумывать что-то новое.
-      </p>
-      <p className="absolute left-[87px] text-[#b8bae0] text-[30px] top-[108px] w-[282px]" data-node-id="1:13044">
-        Как решаем проблему
-      </p>
-    </div>
-  );
-}
-
-type Visual3Props = {
-  className?: string;
-  property1?: "Default";
-};
-
-function Visual3({ className, property1 = "Default" }: Visual3Props) {
-  return (
-    <div className={className || '[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] w-[456px]'} data-node-id="1:13053">
-      <p className="absolute left-[24px] text-[20px] text-white top-[272px] w-[408px]" data-node-id="1:13054">
-        Мы создали особый режим для работы. Он похож на известную технику «Помодоро» (когда чередуются отрезки работы и отдыха), но работает гораздо умнее. Обычный таймер просто отсчитывает минуты, а наша система следит за реальным состоянием человека по сигналам мозга. Она сама определяет, когда вы устали и пора сделать перерыв, а когда вы способны работать продуктивно. Например, если устройство видит, что уровень концентрации упал, оно не предлагает вам «силой» доделывать задачу, а советует переключиться на более лёгкую или сделать внеочередной отдых.
-      </p>
-      <p className="absolute left-[87px] text-[#b8bae0] text-[30px] top-[108px] w-[282px]" data-node-id="1:13055">
-        Как решаем проблему
-      </p>
     </div>
   );
 }
@@ -993,24 +986,6 @@ function Component3({ className, property1 = "1" }: Component3Props) {
           </div>
         </div>
       </div>
-    </div>
-  );
-}
-
-type Visual4Props = {
-  className?: string;
-  property1?: "Default";
-};
-
-function Visual4({ className, property1 = "Default" }: Visual4Props) {
-  return (
-    <div className={className || "bg-[#020010] content-stretch flex flex-col gap-[10px] h-[250.5px] items-center overflow-clip px-[87px] py-[21px] relative rounded-[30px] w-[456px]"} data-node-id="1:13064">
-      <p className="absolute left-[24px] text-[20px] text-white top-[272px] w-[408px]" data-node-id="1:13065">
-        Мы не показываем пользователю заумные таблицы. Вместо этого мы даем ему понятную картинку его состояния прямо сейчас и сразу говорим конкретными словами, что нужно делать. Всё просто и без лишней головной боли.
-      </p>
-      <p className="absolute left-[87px] text-[#b8bae0] text-[30px] top-[108px] w-[282px]" data-node-id="1:13066">
-        Как решаем проблему
-      </p>
     </div>
   );
 }
@@ -2401,7 +2376,7 @@ export default function Neiro() {
               <div className="absolute h-[30.333px] left-[415px] top-[178.12px] w-[41.167px]" data-node-id="1:9630" data-name="Vector">
                 <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
               </div>
-              <Visual4 className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
+              <SolutionCard id="1:13064" solution="summary" />
             </div>
             <DemoPhoneCard number={1} data-node-id="1:9632">
               <div className="absolute h-[630px] left-[320px] top-[132.12px] w-[562px]" data-node-id="1:9633">
@@ -2447,7 +2422,7 @@ export default function Neiro() {
               <div className="absolute h-[30.333px] left-[415px] top-[178.12px] w-[41.167px]" data-node-id="1:9648" data-name="Vector">
                 <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
               </div>
-              <Visual3 className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
+              <SolutionCard id="1:13053" solution="focus" />
             </div>
           </div>
           <div className="content-stretch flex gap-[36px] items-start relative shrink-0" data-node-id="1:9650">
@@ -2467,7 +2442,7 @@ export default function Neiro() {
               <div className="absolute h-[30.333px] left-[415px] top-[178.12px] w-[41.167px]" data-node-id="1:9656" data-name="Vector">
                 <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
               </div>
-              <Visual2 className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
+              <SolutionCard id="1:13042" solution="rhythm" />
             </div>
             <DemoPhoneCard number={3} data-node-id="1:9658">
               <div className="absolute h-[630px] left-[392px] top-[-337.88px] w-[562px]" data-node-id="1:9659">
@@ -2767,7 +2742,7 @@ export default function Neiro() {
               <div className="absolute h-[30.333px] left-[415px] top-[178.12px] w-[41.167px]" data-node-id="1:9768" data-name="Vector">
                 <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
               </div>
-              <Visual1 className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
+              <SolutionCard id="1:13074" solution="exercises" />
             </div>
           </div>
           <div className="content-stretch flex gap-[36px] items-start relative shrink-0 w-[1144px]" data-node-id="1:9770">
@@ -2789,7 +2764,7 @@ export default function Neiro() {
                   </div>
                 </div>
               </div>
-              <Visual className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
+              <SolutionCard id="1:13084" solution="exercises" />
             </div>
             <DemoPhoneCard number={4} data-node-id="1:9779">
               <div className="absolute h-[630px] left-[-76px] top-[-324.63px] w-[562px]" data-node-id="1:9780">
