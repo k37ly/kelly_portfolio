@@ -6,27 +6,19 @@ const smoothStep = (t: number) => t * t * (3 - 2 * t);
 
 export default function PortraitSlider() {
   const [value, setValue] = useState(0);
-  const [playing, setPlaying] = useState(false);
   const animation = useRef(0);
+  const slider = useRef<HTMLInputElement>(null);
   const progress = value / 100;
   const starTravel = 362.25 * progress;
 
-  useEffect(() => () => cancelAnimationFrame(animation.current), []);
-
   function stop() {
     cancelAnimationFrame(animation.current);
-    setPlaying(false);
+    animation.current = -1;
   }
 
-  function play() {
-    if (playing) {
-      stop();
-      return;
-    }
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  useEffect(() => {
+    if (!slider.current || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let start: number | undefined;
-    setValue(0);
-    setPlaying(true);
     function advance(now: number) {
       start ??= now;
       const seconds = (now - start) / 1000;
@@ -37,13 +29,21 @@ export default function PortraitSlider() {
         : 0;
       setValue(fraction * 100);
       if (seconds < 9.5) animation.current = requestAnimationFrame(advance);
-      else setPlaying(false);
     }
-    animation.current = requestAnimationFrame(advance);
-  }
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry?.isIntersecting) return;
+      observer.disconnect();
+      if (animation.current !== -1) animation.current = requestAnimationFrame(advance);
+    });
+    observer.observe(slider.current);
+    return () => {
+      observer.disconnect();
+      cancelAnimationFrame(animation.current);
+    };
+  }, []);
 
   return (
-    <div className="group/portrait relative h-[581.25px] w-[531px] shrink-0 drop-shadow-[0px_3px_1.5px_#00000085] [--portrait-hit:max(64px,calc(44px/var(--frame-scale,1)))] max-[700px]:z-10" data-node-id="1:16126">
+    <div className="relative h-[581.25px] w-[531px] shrink-0 drop-shadow-[0px_3px_1.5px_#00000085] [--portrait-hit:max(64px,calc(44px/var(--frame-scale,1)))] max-[700px]:z-10" data-node-id="1:16126">
       <div className="absolute contents left-[-15px] top-0" data-node-id="I1:16126;1:8195" data-name="Mask group">
         <div className="absolute h-[580.5px] left-[-110.25px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[95.25px_11.25px] mask-size-[535.5px_548.25px] top-[-11.25px] w-[752.736px]" data-node-id="I1:16126;1:8197" style={{ maskImage: 'url("/assets/5c1b68c235eb1741.svg")' }} data-name="image 304">
           <FrameImage alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/assets/dbd15b0d1badaded.png" />
@@ -101,6 +101,7 @@ export default function PortraitSlider() {
         </div>
       </div>
       <input
+        ref={slider}
         type="range"
         min={0}
         max={100}
@@ -109,6 +110,7 @@ export default function PortraitSlider() {
         aria-label="Портрет: от фотографии к иллюстрации"
         aria-valuetext={value === 0 ? 'Фотография' : value === 100 ? 'Иллюстрация' : `${Math.round(value)}% иллюстрации`}
         className="absolute top-[568.125px] z-10 m-0 h-[var(--portrait-hit)] w-[calc(362.25px+var(--portrait-hit))] -translate-y-1/2 cursor-grab touch-pan-y appearance-none rounded-full bg-transparent [left:calc(83.625px_-_var(--portrait-hit)/2)] active:cursor-grabbing focus-visible:outline-[#ffcc67] [&::-moz-range-thumb]:size-[var(--portrait-hit)] [&::-moz-range-thumb]:border-0 [&::-moz-range-thumb]:bg-transparent [&::-webkit-slider-thumb]:size-[var(--portrait-hit)] [&::-webkit-slider-thumb]:appearance-none [&::-webkit-slider-thumb]:bg-transparent"
+        onFocus={stop}
         onPointerDown={(event) => {
           stop();
           event.currentTarget.focus({ preventScroll: true });
@@ -118,17 +120,6 @@ export default function PortraitSlider() {
           setValue(event.currentTarget.valueAsNumber);
         }}
       />
-      <button
-        type="button"
-        aria-label={playing ? 'Остановить анимацию портрета' : 'Показать анимацию портрета'}
-        aria-pressed={playing}
-        className="pointer-events-none absolute right-2 top-2 z-10 grid size-[var(--portrait-hit)] cursor-pointer place-items-center rounded-full border border-[#c99559] bg-[#2c221d] text-[#ffdc97] opacity-0 group-hover/portrait:pointer-events-auto group-hover/portrait:opacity-100 group-focus-within/portrait:pointer-events-auto group-focus-within/portrait:opacity-100 focus-visible:pointer-events-auto focus-visible:opacity-100 motion-reduce:hidden"
-        onClick={play}
-      >
-        <svg aria-hidden="true" className="size-[calc(20px/var(--frame-scale,1))]" viewBox="0 0 24 24" fill="currentColor">
-          <path d={playing ? 'M6 5h4v14H6zm8 0h4v14h-4z' : 'M8 5v14l12-7z'} />
-        </svg>
-      </button>
     </div>
   );
 }
