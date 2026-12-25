@@ -282,8 +282,8 @@ function Shablon1({ className, property1 = "_2" }: Shablon1Props) {
               <FrameImage alt="" className="block max-w-none size-full" src={imgGroup2136140298} />
             </div>
           </div>
-          <div className="content-stretch flex flex-col items-start relative shadow-[0px_-1.309px_26.041px_0px_#0b0f27,0px_5.234px_5.234px_0px_#000000ab] shrink-0 w-full" data-node-id="I1:16845;1:8530">
-            <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[31.406px] text-white w-full" data-node-id="I1:16845;1:8531">
+          <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="I1:16845;1:8530">
+            <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[31.406px] text-white text-shadow-[0_0.08em_0.16em_#000c] w-full" data-node-id="I1:16845;1:8531">
               Мобильное приложение
             </p>
           </div>
@@ -292,8 +292,8 @@ function Shablon1({ className, property1 = "_2" }: Shablon1Props) {
               <div className="blur-[88.983px] h-[940.863px] relative w-[482.863px]" style={{ backgroundImage: "linear-gradient(71.33474126554025deg, rgba(62, 32, 136, 0) 26.16%, rgba(109, 56, 238, 0.18) 81.505%)" }} />
             </div>
           </div>
-          <div className="content-stretch flex items-center relative shadow-[0px_-1.309px_26.041px_0px_#0b0f27,0px_5.234px_5.234px_0px_#000000ab] shrink-0" data-node-id="I1:16845;1:8533">
-            <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[83.749px] text-center w-[762.897px]" data-node-id="I1:16845;1:8534">
+          <div className="content-stretch flex items-center relative shrink-0" data-node-id="I1:16845;1:8533">
+            <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[83.749px] text-center text-shadow-[0_0.08em_0.16em_#000c] w-[762.897px]" data-node-id="I1:16845;1:8534">
               Приложение для нейроинтерфейса
             </p>
           </div>

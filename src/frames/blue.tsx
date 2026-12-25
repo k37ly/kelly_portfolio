@@ -2036,8 +2036,8 @@ export default function Neiro() {
                     <FrameImage alt="" className="block max-w-none size-full" src={imgGroup2136140298} />
                   </div>
                 </div>
-                <div className="content-stretch flex flex-col items-start relative shadow-[0px_-1.251px_24.903px_0px_#0b0f27,0px_5.006px_5.006px_0px_#000000ab] shrink-0 w-full" data-node-id="I1:9505;1:8530">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[27px] text-white w-full" data-node-id="I1:9505;1:8531">
+                <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="I1:9505;1:8530">
+                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[27px] text-white text-shadow-[0_0.08em_0.16em_#000c] w-full" data-node-id="I1:9505;1:8531">
                     Мобильное приложение
                   </p>
                 </div>
@@ -2046,8 +2046,8 @@ export default function Neiro() {
                     <div className="blur-[85.097px] h-[899.777px] relative w-[461.777px]" style={{ backgroundImage: "linear-gradient(71.3347419326449deg, rgba(62, 32, 136, 0) 26.16%, rgba(109, 56, 238, 0.18) 81.505%)" }} />
                   </div>
                 </div>
-                <div className="content-stretch flex items-center relative shadow-[0px_-1.251px_24.903px_0px_#0b0f27,0px_5.006px_5.006px_0px_#000000ab] shrink-0" data-node-id="I1:9505;1:8533">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[60px] text-center w-[729.583px]" data-node-id="I1:9505;1:8534">
+                <div className="content-stretch flex items-center relative shrink-0" data-node-id="I1:9505;1:8533">
+                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[60px] text-center text-shadow-[0_0.08em_0.16em_#000c] w-[729.583px]" data-node-id="I1:9505;1:8534">
                     Приложение для нейроинтерфейса
                   </p>
                 </div>

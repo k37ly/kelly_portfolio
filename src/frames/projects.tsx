@@ -382,8 +382,8 @@ export default function Library() {
                     <FrameImage alt="" className="block max-w-none size-full" src={imgGroup2136140298} />
                   </div>
                 </div>
-                <div className="content-stretch flex flex-col items-start relative shadow-[0px_-0.75px_14.925px_0px_#0b0f27,0px_3px_3px_0px_#000000ab] shrink-0 w-full" data-node-id="I1:16750;1:8530">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[18px] text-left text-white w-full" data-node-id="I1:16750;1:8531">
+                <div className="content-stretch flex flex-col items-start relative shrink-0 w-full" data-node-id="I1:16750;1:8530">
+                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[18px] text-left text-white text-shadow-[0_0.08em_0.16em_#000c] w-full" data-node-id="I1:16750;1:8531">
                     Мобильное приложение
                   </p>
                 </div>
@@ -392,8 +392,8 @@ export default function Library() {
                     <div className="blur-[51px] h-[539.25px] relative w-[276.75px]" style={{ backgroundImage: "linear-gradient(71.334741440184deg, rgba(62, 32, 136, 0) 26.16%, rgba(109, 56, 238, 0.18) 81.505%)" }} />
                   </div>
                 </div>
-                <div className="content-stretch flex items-center relative shadow-[0px_-0.75px_14.925px_0px_#0b0f27,0px_3px_3px_0px_#000000ab] shrink-0" data-node-id="I1:16750;1:8533">
-                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[48px] text-center w-[437.25px]" data-node-id="I1:16750;1:8534">
+                <div className="content-stretch flex items-center relative shrink-0" data-node-id="I1:16750;1:8533">
+                  <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[normal] not-italic relative shrink-0 text-[#f2f2f2] text-[48px] text-center text-shadow-[0_0.08em_0.16em_#000c] w-[437.25px]" data-node-id="I1:16750;1:8534">
                     Приложение для нейроинтерфейса
                   </p>
                 </div>
