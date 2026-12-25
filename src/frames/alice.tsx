@@ -1387,10 +1387,10 @@ export default function SmartHomeFull() {
                   <FrameImage alt="" className="absolute block inset-0 max-w-none size-full" src={imgVector1} />
                 </div>
               </div>
-              <div className="bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] shrink-0 w-[620px]" data-node-id="1:11187" data-name="visual">
+              <div className="group bg-[#020010] content-stretch flex flex-col h-[665px] items-start overflow-clip px-[136px] relative rounded-[30px] shrink-0 w-[620px] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#aa88ff]" data-node-id="1:11187" data-name="visual" role="figure" aria-label="Демонстрация добавления устройства с Алисой" tabIndex={0}>
                 <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[628px] left-1/2 top-[calc(50%-0.39px)] w-[620px]" data-node-id="1:11188" data-name="Component 13">
                   <div className="-translate-x-1/2 absolute bg-[#6d38ee40] blur-[23.28px] bottom-[21.5%] left-1/2 rounded-[27.731px] top-[22.61%] w-[170px]" data-node-id="I1:11188;1:13239" />
-                  <div className="-translate-x-1/2 absolute bottom-[21.18%] left-1/2 top-[22.45%] w-[172px]" data-node-id="I1:11188;1:13240" data-name="iPhone 16 Dark">
+                  <div className="-translate-x-1/2 absolute z-10 bottom-[21.18%] left-1/2 top-[22.45%] w-[172px] [transition:transform_1022ms_cubic-bezier(0.16,1,0.3,1)] group-hover:[transform:translateY(0.7px)_scale(1.813)] group-focus-visible:[transform:translateY(0.7px)_scale(1.813)] motion-reduce:transition-none" data-node-id="I1:11188;1:13240" data-name="iPhone 16 Dark">
                     <div className="absolute h-[286.808px] left-[-1.08px] right-[0.36px] top-[67.19px]" data-node-id="I1:11188;1:13241" data-name="side-buttons">
                       <div className="absolute flex h-[43.293px] items-center justify-center left-[170.46px] top-[46.45px] w-[2.255px]" data-node-id="I1:11188;1:13242">
                         <div className="flex-none rotate-180">
