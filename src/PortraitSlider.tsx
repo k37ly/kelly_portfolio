@@ -43,7 +43,7 @@ export default function PortraitSlider() {
   }
 
   return (
-    <div className="group/portrait relative h-[581.25px] w-[531px] shrink-0 drop-shadow-[0px_3px_1.5px_#00000085] [--portrait-hit:max(64px,calc(44px/var(--frame-scale,1)))]" data-node-id="1:16126">
+    <div className="group/portrait relative h-[581.25px] w-[531px] shrink-0 drop-shadow-[0px_3px_1.5px_#00000085] [--portrait-hit:max(64px,calc(44px/var(--frame-scale,1)))] max-[700px]:z-10" data-node-id="1:16126">
       <div className="absolute contents left-[-15px] top-0" data-node-id="I1:16126;1:8195" data-name="Mask group">
         <div className="absolute h-[580.5px] left-[-110.25px] mask-alpha mask-intersect mask-no-clip mask-no-repeat mask-position-[95.25px_11.25px] mask-size-[535.5px_548.25px] top-[-11.25px] w-[752.736px]" data-node-id="I1:16126;1:8197" style={{ maskImage: 'url("/assets/5c1b68c235eb1741.svg")' }} data-name="image 304">
           <FrameImage alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src="/assets/dbd15b0d1badaded.png" />
