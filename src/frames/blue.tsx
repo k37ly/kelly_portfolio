@@ -1,3 +1,4 @@
+import { useId, useState } from 'react';
 import { FrameImage, LoopingGif, DemoSlot } from '../FrameMedia';
 const imgProperty1Default = "/assets/bb6750b1067ed9fe.svg";
 const img3 = "/assets/d13e89099d513b68.png";
@@ -997,89 +998,53 @@ function Visual4({ className, property1 = "Default" }: Visual4Props) {
   );
 }
 
-type Frame4Props = {
-  className?: string;
-  property1?: "Default";
-};
+const benefitCards = [
+  { id: '1:11311', title: 'Не оставляет вопросов', description: 'вы сразу получаете четкий ответ, в порядке вы или нет.' },
+  { id: '1:11320', title: 'Безопасное', description: 'Оно дает конкретные и простые подсказки, что делать дальше стрессовых ситуациях.' },
+  { id: '1:11329', title: 'Не усиливает стресс', description: 'Помогает успокоиться и расслабиться, а не паниковать еще больше.' },
+  { id: '1:11338', title: 'Учит чувствовать себя', description: 'Помогает вам снова научиться слышать и понимать свое собственное тело.' },
+];
 
-function Frame4({ className, property1 = "Default" }: Frame4Props) {
+function BenefitCard({ id, title, description }: (typeof benefitCards)[number]) {
+  const textId = useId();
+  const [hovered, setHovered] = useState(false);
+  const [pinned, setPinned] = useState(false);
+  const revealed = hovered || pinned;
   return (
-    <div className={className || "bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] w-[273px]"} data-node-id="1:11338">
-      <div className="absolute content-stretch flex flex-col gap-[13.76px] items-start justify-center left-[18px] top-[83.12px] w-[246px]" data-node-id="1:11339">
-        <div className="bg-[#0e183333] content-stretch flex flex-col h-[128.719px] items-start justify-center relative rounded-[200px] shrink-0 w-full" data-node-id="1:11340">
-          <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[1.38] not-italic relative shrink-0 text-[#b8bae0] text-[30px] text-center tracking-[-1%] w-[229.356px]" data-node-id="1:11341">
-            Учит чувствовать себя
-          </p>
-        </div>
-        <p className="[word-break:break-word] bg-clip-text bg-gradient-to-b [font-family:var(--face-3270-semi-condensed-condensed)] from-white leading-[1.38] not-italic relative shrink-0 text-[20px] text-[transparent] text-center to-[#00000000] tracking-[-1%] w-full" data-node-id="1:11342">
-          Помогает вам снова научиться слышать и понимать свое собственное тело.
-        </p>
-      </div>
-    </div>
-  );
-}
-
-type Frame5Props = {
-  className?: string;
-  property1?: "Default";
-};
-
-function Frame5({ className, property1 = "Default" }: Frame5Props) {
-  return (
-    <div className={className || "bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] w-[273px]"} data-node-id="1:11329">
-      <div className="absolute content-stretch flex flex-col gap-[13.76px] items-start justify-center left-[18px] top-[83.12px] w-[246px]" data-node-id="1:11330">
-        <div className="bg-[#0e183333] content-stretch flex flex-col h-[129.056px] items-start justify-center relative rounded-[200px] shrink-0 w-full" data-node-id="1:11331">
-          <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[1.38] not-italic relative shrink-0 text-[#b8bae0] text-[30px] text-center tracking-[-1%] w-full" data-node-id="1:11332">
-            Не усиливает стресс
-          </p>
-        </div>
-        <p className="[word-break:break-word] bg-clip-text bg-gradient-to-b [font-family:var(--face-3270-semi-condensed-condensed)] from-white leading-[1.38] not-italic relative shrink-0 text-[20px] text-[transparent] text-center to-[#00000000] tracking-[-1%] w-full" data-node-id="1:11333">
-          Помогает успокоиться и расслабиться, а не паниковать еще больше.
-        </p>
-      </div>
-    </div>
-  );
-}
-
-type Frame6Props = {
-  className?: string;
-  property1?: "Default";
-};
-
-function Frame6({ className, property1 = "Default" }: Frame6Props) {
-  return (
-    <div className={className || "bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] w-[273px]"} data-node-id="1:11320">
-      <div className="absolute content-stretch flex flex-col gap-[13.76px] items-start justify-center left-[18px] top-[83.12px] w-[246px]" data-node-id="1:11321">
-        <div className="bg-[#0e183333] content-stretch flex flex-col h-[128.801px] items-start justify-center relative rounded-[200px] shrink-0 w-full" data-node-id="1:11322">
-          <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[1.38] not-italic relative shrink-0 text-[#b8bae0] text-[30px] text-center tracking-[-1%] w-full" data-node-id="1:11323">
-            Безопасное
-          </p>
-        </div>
-        <p className="[word-break:break-word] bg-clip-text bg-gradient-to-b [font-family:var(--face-3270-semi-condensed-condensed)] from-white leading-[1.38] not-italic relative shrink-0 text-[20px] text-[transparent] text-center to-[#00000000] tracking-[-1%] w-full" data-node-id="1:11324">
-          Оно дает конкретные и простые подсказки, что делать дальше стрессовых ситуациях.
-        </p>
-      </div>
-    </div>
-  );
-}
-
-type Frame7Props = {
-  className?: string;
-  property1?: "Default";
-};
-
-function Frame7({ className, property1 = "Default" }: Frame7Props) {
-  return (
-    <div className={className || "bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] w-[273px]"} data-node-id="1:11311">
-      <div className="absolute content-stretch flex flex-col gap-[13.76px] items-start justify-center left-[18px] top-[83.12px] w-[246px]" data-node-id="1:11312">
-        <div className="bg-[#0e183333] content-stretch flex flex-col h-[128.623px] items-start justify-center relative rounded-[200px] shrink-0 w-full" data-node-id="1:11313">
-          <p className="[word-break:break-word] [font-family:var(--face-3270-semi-condensed-condensed)] leading-[1.38] not-italic relative shrink-0 text-[#b8bae0] text-[30px] text-center tracking-[-1%] w-full" data-node-id="1:11314">
-            Не оставляет вопросов
-          </p>
-        </div>
-        <p className="[word-break:break-word] bg-clip-text bg-gradient-to-b [font-family:var(--face-3270-semi-condensed-condensed)] from-white leading-[1.38] not-italic relative shrink-0 text-[20px] text-[transparent] text-center to-[#00000000] tracking-[-1%] w-full" data-node-id="1:11315">{`вы сразу получаете четкий ответ, в порядке вы или нет. `}</p>
-      </div>
-    </div>
+    <button
+      type="button"
+      data-node-id={id}
+      aria-label={title}
+      aria-describedby={textId}
+      aria-controls={textId}
+      aria-expanded={revealed}
+      className="relative h-[290px] min-w-0 cursor-pointer overflow-clip rounded-[18px] bg-[#030011] text-center leading-[1.38] text-[#f2f2f2] focus-visible:outline-[#b8bae0] max-[1000px]:h-[190px]"
+      onPointerEnter={(event) => { if (event.pointerType === 'mouse') setHovered(true); }}
+      onPointerLeave={() => setHovered(false)}
+      onClick={() => {
+        setHovered(false);
+        setPinned((value) => !value);
+      }}
+      onKeyDown={(event) => {
+        if (event.key === 'Escape') {
+          setHovered(false);
+          setPinned(false);
+        }
+      }}
+    >
+      <span
+        aria-hidden="true"
+        className={`absolute inset-x-[14px] top-[83px] grid h-[129px] place-items-center rounded-full bg-[#0e183333] px-1 text-[30px] text-[#b8bae0] transition-[translate,opacity] duration-[450ms] ease-in-out motion-reduce:transition-none max-[1000px]:inset-x-2 max-[1000px]:top-[43px] max-[1000px]:h-[80px] max-[1000px]:text-xl ${revealed ? '-translate-y-[calc(100%+84px)] opacity-0' : 'translate-y-0 opacity-100'}`}
+      >
+        {title}
+      </span>
+      <span
+        id={textId}
+        className={`absolute inset-x-[18px] text-[20px] transition-[top,translate] duration-[450ms] ease-in-out motion-reduce:transition-none max-[1000px]:inset-x-2.5 max-[1000px]:text-base ${revealed ? 'top-1/2 -translate-y-1/2' : 'top-[77%] translate-y-0'}`}
+      >
+        {description}
+      </span>
+    </button>
   );
 }
 
@@ -2395,11 +2360,8 @@ export default function Neiro() {
             <p className="leading-[1.38] mb-0">{` `}</p>
             <p className="leading-[1.38]">Мы продумали логику работы так, что приложение</p>
           </div>
-          <div className="content-stretch flex gap-[18px] items-center relative shrink-0" data-node-id="1:9617">
-            <Frame7 className="bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] shrink-0 w-[273px]" />
-            <Frame6 className="bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] shrink-0 w-[273px]" />
-            <Frame5 className="bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] shrink-0 w-[273px]" />
-            <Frame4 className="bg-[#030011] content-stretch flex flex-col h-[290px] items-center justify-center overflow-clip p-[18px] relative rounded-[18px] shrink-0 w-[273px]" />
+          <div className="relative grid w-[1146px] shrink-0 grid-cols-4 gap-[18px] max-[1000px]:w-[80vw] max-[1000px]:grid-cols-2 max-[1000px]:gap-3 max-[1000px]:[zoom:calc(1/var(--frame-scale))] max-[380px]:grid-cols-1" data-node-id="1:9617">
+            {benefitCards.map((card) => <BenefitCard key={card.id} {...card} />)}
           </div>
         </div>
         <div className="content-stretch flex flex-col gap-[36px] items-end justify-center px-[147px] relative shrink-0 w-full" data-node-id="1:9622" data-name="block">
