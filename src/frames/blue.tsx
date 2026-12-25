@@ -1,5 +1,22 @@
-import { useId, useState } from 'react';
+import { useId, useState, type ComponentPropsWithoutRef } from 'react';
 import { FrameImage, LoopingGif, DemoSlot } from '../FrameMedia';
+
+const demoPhoneMotion = '[transition:transform_1022ms_cubic-bezier(0.16,1,0.3,1)] group-hover/blue-phone:[transform:translateY(var(--phone-zoom-offset,-28px))_scale(1.32)] group-focus-visible/blue-phone:[transform:translateY(var(--phone-zoom-offset,-28px))_scale(1.32)] motion-reduce:transition-none';
+
+function DemoPhoneCard({ children, number, ...props }: ComponentPropsWithoutRef<'div'> & { number: number }) {
+  return (
+    <div
+      {...props}
+      className="group/blue-phone relative h-[495px] w-[652px] shrink-0 overflow-clip rounded-[30px] bg-[#020010] focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-[#a1dfff]"
+      data-name="visual"
+      role="figure"
+      aria-label={`Демонстрация интерфейса нейроустройства, ${number} из 4`}
+      tabIndex={0}
+    >
+      {children}
+    </div>
+  );
+}
 const imgProperty1Default = "/assets/bb6750b1067ed9fe.svg";
 const img3 = "/assets/d13e89099d513b68.png";
 const imgIPhone13Mini4742 = "/assets/a79ac40b23372f96.png";
@@ -177,7 +194,7 @@ type ComponentProps = {
 function Component({ className, property1 = "Default" }: ComponentProps) {
   return (
     <div className={className || "h-[474px] overflow-clip relative w-[641px]"} data-node-id="1:12081">
-      <div className="-translate-x-1/2 -translate-y-1/2 absolute h-[355.019px] left-[calc(50%+0.26px)] top-[calc(50%-0.49px)] w-[171.526px]" data-node-id="1:12082" data-name="iPhone 14 Pro">
+      <div className={`-translate-x-1/2 -translate-y-1/2 absolute h-[355.019px] left-[calc(50%+0.26px)] top-[calc(50%-0.49px)] w-[171.526px] [--phone-zoom-offset:0px] ${demoPhoneMotion}`} data-node-id="1:12082" data-name="iPhone 14 Pro">
         <div className="absolute contents inset-[0_0.89%_0_0.98%]" data-node-id="1:12083" data-name="Body">
           <div className="absolute border-[#373634] border-[1.606px] border-solid inset-[0.09%_1.16%_0.09%_1.24%] pointer-events-none rounded-[22.242px]" data-node-id="1:12084" data-name="Screen Background">
             <div aria-hidden className="absolute bg-black inset-0 rounded-[22.242px]" />
@@ -636,7 +653,7 @@ type Component1Props = {
 function Component1({ className, property1 = "Default" }: Component1Props) {
   return (
     <div className={className || "h-[474px] relative w-[641px]"} data-node-id="1:12018">
-      <div className="absolute inset-[16.25%_34.32%_8.85%_38.92%]" data-node-id="1:12019" data-name="iPhone 14 Pro">
+      <div className={`absolute inset-[16.25%_34.32%_8.85%_38.92%] ${demoPhoneMotion}`} data-node-id="1:12019" data-name="iPhone 14 Pro">
         <div className="absolute contents inset-[0_0.89%_0_0.98%]" data-node-id="1:12020" data-name="Body">
           <div className="absolute border-[#373634] border-[1.606px] border-solid inset-[0.09%_1.16%_0.09%_1.24%] pointer-events-none rounded-[22.242px]" data-node-id="1:12021" data-name="Screen Background">
             <div aria-hidden className="absolute bg-black inset-0 rounded-[22.242px]" />
@@ -777,7 +794,7 @@ type Component2Props = {
 function Component2({ className, property1 = "Default" }: Component2Props) {
   return (
     <div className={className || "h-[474px] overflow-clip relative w-[641px]"} data-node-id="1:12670">
-      <div className="absolute inset-[16.25%_34.32%_8.85%_38.92%]" data-node-id="1:12671" data-name="iPhone 14 Pro">
+      <div className={`absolute inset-[16.25%_34.32%_8.85%_38.92%] ${demoPhoneMotion}`} data-node-id="1:12671" data-name="iPhone 14 Pro">
         <div className="absolute contents inset-[0.14%_1.03%_-0.14%_0.84%]" data-node-id="1:12672" data-name="Body">
           <div className="absolute contents inset-[0.14%_1.03%_-0.14%_0.84%]" data-node-id="1:12673" data-name="Body">
             <div className="absolute border-[#373634] border-[1.606px] border-solid inset-[0.23%_1.29%_-0.05%_1.11%] pointer-events-none rounded-[22.242px]" data-node-id="1:12674" data-name="Screen Background">
@@ -881,7 +898,7 @@ type Component3Props = {
 function Component3({ className, property1 = "1" }: Component3Props) {
   return (
     <div className={className || "h-[474px] overflow-clip relative w-[641px]"} data-node-id="1:12904">
-      <div className="absolute inset-[16.24%_34.37%_8.86%_38.69%]" data-node-id="1:12905" data-name="iPhone 14 Pro">
+      <div className={`absolute inset-[16.24%_34.37%_8.86%_38.69%] ${demoPhoneMotion}`} data-node-id="1:12905" data-name="iPhone 14 Pro">
         <div className="absolute contents inset-[0_0.89%_0_0.98%]" data-node-id="1:12906" data-name="Body">
           <div className="absolute border-[#373634] border-[2.313px] border-solid inset-[0.09%_1.16%_0.09%_1.24%] pointer-events-none rounded-[32.025px]" data-node-id="1:12907" data-name="Screen Background">
             <div aria-hidden className="absolute bg-black inset-0 rounded-[32.025px]" />
@@ -2385,7 +2402,7 @@ export default function Neiro() {
               </div>
               <Visual4 className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
             </div>
-            <div className="bg-[#020010] h-[495px] overflow-clip relative rounded-[30px] shrink-0 w-[652px]" data-node-id="1:9632" data-name="visual">
+            <DemoPhoneCard number={1} data-node-id="1:9632">
               <div className="absolute h-[630px] left-[320px] top-[132.12px] w-[562px]" data-node-id="1:9633">
                 <div className="absolute inset-[-15.87%_-17.79%]">
                   <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse1197} />
@@ -2396,11 +2413,11 @@ export default function Neiro() {
                   <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse1197} />
                 </div>
               </div>
-              <Component3 className="absolute h-[474px] left-0 overflow-clip top-[21.12px] w-[641px]" />
-            </div>
+              <Component3 className="absolute h-[474px] left-0 top-[21.12px] w-[641px]" />
+            </DemoPhoneCard>
           </div>
           <div className="content-stretch flex gap-[36px] items-start relative shrink-0" data-node-id="1:9637">
-            <div className="bg-[#020010] h-[495px] overflow-clip relative rounded-[30px] shrink-0 w-[652px]" data-node-id="1:9638" data-name="visual">
+            <DemoPhoneCard number={2} data-node-id="1:9638">
               <div className="absolute h-[209px] left-[334px] top-[12.87px] w-[186px]" data-node-id="1:9639">
                 <div className="absolute inset-[-47.85%_-53.76%]">
                   <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse1199} />
@@ -2411,8 +2428,8 @@ export default function Neiro() {
                   <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse1197} />
                 </div>
               </div>
-              <Component2 className="absolute h-[474px] left-0 overflow-clip top-[21.12px] w-[641px]" />
-            </div>
+              <Component2 className="absolute h-[474px] left-0 top-[21.12px] w-[641px]" />
+            </DemoPhoneCard>
             <div className="content-stretch flex flex-col gap-[36px] items-start relative self-stretch shrink-0" data-node-id="1:9643">
               <div className="bg-gradient-to-b flex-[1_0_0] from-[#02000f] min-h-px overflow-clip relative rounded-[30px] to-[#0f2037] to-[100.36%] via-[#0e0329] via-[86.611%] w-[456px]" data-node-id="1:9644" data-name="visual">
                 <p className="[word-break:break-word] absolute [font-family:var(--face-3270-semi-condensed-condensed)] leading-[1.15] left-[67px] not-italic text-[27px] text-white top-[calc(50%-62.13px)] w-[361px]" data-node-id="1:9646">
@@ -2451,14 +2468,14 @@ export default function Neiro() {
               </div>
               <Visual2 className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
             </div>
-            <div className="bg-[#020010] h-[495px] overflow-clip relative rounded-[30px] shrink-0 w-[652px]" data-node-id="1:9658" data-name="visual">
+            <DemoPhoneCard number={3} data-node-id="1:9658">
               <div className="absolute h-[630px] left-[392px] top-[-337.88px] w-[562px]" data-node-id="1:9659">
                 <div className="absolute inset-[-15.87%_-17.79%]">
                   <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse1197} />
                 </div>
               </div>
               <Component1 className="absolute h-[474px] left-0 top-[21.12px] w-[641px]" />
-            </div>
+            </DemoPhoneCard>
           </div>
           <div className="content-stretch flex h-[729px] items-start relative shrink-0" data-node-id="1:9662">
             <div className="content-stretch flex flex-col gap-[36px] h-full items-start relative shrink-0" data-node-id="1:9663">
@@ -2773,7 +2790,7 @@ export default function Neiro() {
               </div>
               <Visual className="[word-break:break-word] bg-[#020010] content-stretch flex flex-col [font-family:var(--face-3270-semi-condensed-condensed)] gap-[10px] h-[250.5px] items-center leading-[1.15] not-italic overflow-clip px-[87px] py-[21px] relative rounded-[30px] shrink-0 w-[456px]" />
             </div>
-            <div className="bg-[#020010] h-[495px] overflow-clip relative rounded-[30px] shrink-0 w-[652px]" data-node-id="1:9779" data-name="visual">
+            <DemoPhoneCard number={4} data-node-id="1:9779">
               <div className="absolute h-[630px] left-[-76px] top-[-324.63px] w-[562px]" data-node-id="1:9780">
                 <div className="absolute inset-[-15.87%_-17.79%]">
                   <FrameImage alt="" className="block max-w-none size-full" src={imgEllipse1197} />
@@ -2785,7 +2802,7 @@ export default function Neiro() {
                 </div>
               </div>
               <Component className="-translate-x-1/2 -translate-y-1/2 absolute h-[474px] left-[calc(50%+0.5px)] overflow-clip top-[calc(50%+0.12px)] w-[641px]" />
-            </div>
+            </DemoPhoneCard>
           </div>
         </div>
         <div className="content-stretch flex flex-col gap-[36px] items-start relative shrink-0 w-[1144px]" data-node-id="1:9783">
