@@ -1,1 +1,10 @@
-{}
+{
+  "description": "An interactive designer portfolio showcasing project case studies, user flows, experience, skills, and contact details with responsive navigation across devices.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
