@@ -14,6 +14,19 @@
 [data-portfolio-frame="projects"] { min-height: 1138px; }
 [data-portfolio-frame="contacts"] { min-height: 1015px; background: #1b1a1a; }
 [data-portfolio-frame="blue"], [data-portfolio-frame="alice"] { border-radius: 0; }
+/* Embedded Bayer site screens only; explicit Forum and Inter styles stay intact. */
+[data-portfolio-frame="bayer"] :is(
+  [data-node-id="1:9814"], [data-node-id="1:9866"], [data-node-id="1:9955"],
+  [data-node-id="1:9981"], [data-node-id="1:10026"], [data-node-id="1:10083"],
+  [data-node-id="1:10119"], [data-node-id="1:10141"], [data-node-id="1:10167"],
+  [data-node-id="1:10232"], [data-node-id="1:10296"], [data-node-id="1:10378"],
+  [data-node-id="1:10697"], [data-node-id="1:10729"], [data-node-id="1:10776"],
+  [data-node-id="1:10798"], [data-node-id="1:10871"]
+) {
+  font-family: var(--face-sf-pro-regular);
+  --face-aa-stetica-regular: var(--face-sf-pro-regular);
+  --face-aa-stetica-medium: "SF Pro:Medium", var(--face-sf-pro-regular);
+}
 [data-case-toc-anchor] { scroll-margin-top: 8px; }
 [data-portfolio-frame="flowblue"] { min-height: 3673px; }
 [data-portfolio-frame="flowalice"] { min-height: 2000px; }
